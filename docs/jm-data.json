@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-29T04:19:54+09:00",
+  "updatedAt": "2026-11-29T05:20:30+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 89483182,
-    "orders": 3006,
-    "aov": 29768
+    "sales": 89549512,
+    "orders": 3007,
+    "aov": 29780
   },
   "month": {
-    "salesTotal": 22148424,
-    "unitsTotal": 718,
-    "ordersTotal": 626,
+    "salesTotal": 22214754,
+    "unitsTotal": 720,
+    "ordersTotal": 627,
     "days": 29
   },
   "lastYear": {
@@ -135,7 +135,7 @@
       },
       {
         "date": "2026-11-29",
-        "sales": 27500
+        "sales": 93830
       }
     ],
     "points_lastyear": [
@@ -258,11 +258,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 1,
+    "todayUnits": 3,
     "yesterdayUnits": 11,
-    "todayOrders": 1,
+    "todayOrders": 2,
     "yesterdayOrders": 10,
-    "todaySales": 27500,
+    "todaySales": 93830,
     "yesterdaySales": 328702
   },
   "top5": [
@@ -289,17 +289,17 @@
     },
     {
       "rank": 4,
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "units": 55,
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+    },
+    {
+      "rank": 5,
       "title": "『本革ボディーバッグ』（姫路レザー）",
       "units": 55,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
-    },
-    {
-      "rank": 5,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
-      "units": 54,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     }
   ]
 }
