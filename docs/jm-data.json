@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-29T21:24:31+09:00",
+  "updatedAt": "2026-11-29T22:19:59+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 89741341,
-    "orders": 3013,
-    "aov": 29785
+    "sales": 90031122,
+    "orders": 3018,
+    "aov": 29831
   },
   "month": {
-    "salesTotal": 22406583,
-    "unitsTotal": 727,
-    "ordersTotal": 633,
+    "salesTotal": 22696364,
+    "unitsTotal": 737,
+    "ordersTotal": 638,
     "days": 29
   },
   "lastYear": {
@@ -135,7 +135,7 @@
       },
       {
         "date": "2026-11-29",
-        "sales": 285659
+        "sales": 575440
       }
     ],
     "points_lastyear": [
@@ -258,18 +258,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 10,
+    "todayUnits": 20,
     "yesterdayUnits": 11,
-    "todayOrders": 8,
+    "todayOrders": 13,
     "yesterdayOrders": 10,
-    "todaySales": 285659,
+    "todaySales": 575440,
     "yesterdaySales": 328702
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 88,
+      "units": 89,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -297,7 +297,7 @@
     {
       "rank": 5,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 55,
+      "units": 56,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     }
