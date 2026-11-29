@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-30T07:19:47+09:00",
+  "updatedAt": "2026-11-30T08:19:35+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 90236987,
-    "orders": 3024,
-    "aov": 29840
+    "sales": 90276972,
+    "orders": 3026,
+    "aov": 29834
   },
   "month": {
-    "salesTotal": 22902229,
-    "unitsTotal": 744,
-    "ordersTotal": 644,
+    "salesTotal": 22942214,
+    "unitsTotal": 746,
+    "ordersTotal": 646,
     "days": 30
   },
   "lastYear": {
@@ -139,7 +139,7 @@
       },
       {
         "date": "2026-11-30",
-        "sales": 0
+        "sales": 39985
       }
     ],
     "points_lastyear": [
@@ -266,11 +266,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 0,
+    "todayUnits": 2,
     "yesterdayUnits": 27,
-    "todayOrders": 0,
+    "todayOrders": 2,
     "yesterdayOrders": 19,
-    "todaySales": 0,
+    "todaySales": 39985,
     "yesterdaySales": 781305
   },
   "top5": [
@@ -291,7 +291,7 @@
     {
       "rank": 3,
       "title": "「防水イージーパンツ」~RELAXシリーズ",
-      "units": 62,
+      "units": 63,
       "handle": "waterproof-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1cf702eef58fa10dff4f56a6541ae1f9.jpg?v=1776451570"
     },
@@ -305,7 +305,7 @@
     {
       "rank": 5,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 57,
+      "units": 58,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     }
