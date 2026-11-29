@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-29T23:20:04+09:00",
+  "updatedAt": "2026-11-30T00:19:54+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 90221037,
-    "orders": 3023,
-    "aov": 29845
+    "sales": 90236987,
+    "orders": 3024,
+    "aov": 29840
   },
   "month": {
-    "salesTotal": 22886279,
-    "unitsTotal": 743,
-    "ordersTotal": 643,
-    "days": 29
+    "salesTotal": 22902229,
+    "unitsTotal": 744,
+    "ordersTotal": 644,
+    "days": 30
   },
   "lastYear": {
-    "salesTotal": 16926104,
-    "days": 29,
+    "salesTotal": 17155270,
+    "days": 30,
     "ordersTotalFullMonth": 480
   },
   "trend": {
@@ -135,7 +135,11 @@
       },
       {
         "date": "2026-11-29",
-        "sales": 765355
+        "sales": 781305
+      },
+      {
+        "date": "2026-11-30",
+        "sales": 0
       }
     ],
     "points_lastyear": [
@@ -254,16 +258,20 @@
       {
         "date": "2025-11-29",
         "sales": 1104400
+      },
+      {
+        "date": "2025-11-30",
+        "sales": 229166
       }
     ]
   },
   "daily": {
-    "todayUnits": 26,
-    "yesterdayUnits": 11,
-    "todayOrders": 18,
-    "yesterdayOrders": 10,
-    "todaySales": 765355,
-    "yesterdaySales": 328702
+    "todayUnits": 0,
+    "yesterdayUnits": 27,
+    "todayOrders": 0,
+    "yesterdayOrders": 19,
+    "todaySales": 0,
+    "yesterdaySales": 781305
   },
   "top5": [
     {
@@ -297,7 +305,7 @@
     {
       "rank": 5,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 56,
+      "units": 57,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     }
