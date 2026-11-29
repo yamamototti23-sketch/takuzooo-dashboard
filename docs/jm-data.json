@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-29T22:19:59+09:00",
+  "updatedAt": "2026-11-29T23:20:04+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 90031122,
-    "orders": 3018,
-    "aov": 29831
+    "sales": 90221037,
+    "orders": 3023,
+    "aov": 29845
   },
   "month": {
-    "salesTotal": 22696364,
-    "unitsTotal": 737,
-    "ordersTotal": 638,
+    "salesTotal": 22886279,
+    "unitsTotal": 743,
+    "ordersTotal": 643,
     "days": 29
   },
   "lastYear": {
@@ -135,7 +135,7 @@
       },
       {
         "date": "2026-11-29",
-        "sales": 575440
+        "sales": 765355
       }
     ],
     "points_lastyear": [
@@ -258,11 +258,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 20,
+    "todayUnits": 26,
     "yesterdayUnits": 11,
-    "todayOrders": 13,
+    "todayOrders": 18,
     "yesterdayOrders": 10,
-    "todaySales": 575440,
+    "todaySales": 765355,
     "yesterdaySales": 328702
   },
   "top5": [
@@ -290,7 +290,7 @@
     {
       "rank": 4,
       "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
-      "units": 56,
+      "units": 58,
       "handle": "graypants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     },
