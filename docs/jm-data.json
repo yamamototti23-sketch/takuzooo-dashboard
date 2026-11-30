@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-11-30T18:26:40+09:00",
+  "updatedAt": "2026-11-30T19:22:25+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 90775360,
-    "orders": 3037,
-    "aov": 29890
+    "sales": 90811990,
+    "orders": 3038,
+    "aov": 29892
   },
   "month": {
-    "salesTotal": 23440602,
-    "unitsTotal": 764,
-    "ordersTotal": 657,
+    "salesTotal": 23477232,
+    "unitsTotal": 765,
+    "ordersTotal": 658,
     "days": 30
   },
   "lastYear": {
@@ -139,7 +139,7 @@
       },
       {
         "date": "2026-11-30",
-        "sales": 562023
+        "sales": 598653
       }
     ],
     "points_lastyear": [
@@ -266,11 +266,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 20,
+    "todayUnits": 21,
     "yesterdayUnits": 27,
-    "todayOrders": 13,
+    "todayOrders": 14,
     "yesterdayOrders": 19,
-    "todaySales": 562023,
+    "todaySales": 598653,
     "yesterdaySales": 757655
   },
   "top5": [
@@ -284,7 +284,7 @@
     {
       "rank": 2,
       "title": "『\"ポーラテック\"フリース』~RELAXシリーズ",
-      "units": 67,
+      "units": 68,
       "handle": "enjoy-the-fluffy-comfort-of-fleece",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1686f80dde80eccaffe5c11e6472fa14_f0557de7-ead3-4f01-ac11-eefa417a164c.jpg?v=1776449445"
     },
