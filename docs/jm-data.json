@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-02T00:26:37+09:00",
+  "updatedAt": "2026-12-02T01:28:09+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91598401,
-    "orders": 3058,
-    "aov": 29954
+    "sales": 91624624,
+    "orders": 3059,
+    "aov": 29952
   },
   "month": {
-    "salesTotal": 646260,
-    "unitsTotal": 11,
-    "ordersTotal": 10,
+    "salesTotal": 672483,
+    "unitsTotal": 12,
+    "ordersTotal": 11,
     "days": 2
   },
   "lastYear": {
@@ -27,7 +27,7 @@
       },
       {
         "date": "2026-12-02",
-        "sales": 78000
+        "sales": 104223
       }
     ],
     "points_lastyear": [
@@ -42,11 +42,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 1,
+    "todayUnits": 2,
     "yesterdayUnits": 10,
-    "todayOrders": 1,
+    "todayOrders": 2,
     "yesterdayOrders": 9,
-    "todaySales": 78000,
+    "todaySales": 104223,
     "yesterdaySales": 568260
   },
   "top5": [
@@ -73,17 +73,17 @@
     },
     {
       "rank": 4,
-      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
-      "units": 1,
-      "handle": "one-wash-processed-coveralls",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
-    },
-    {
-      "rank": 5,
       "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
       "units": 1,
       "handle": "padded-check-shirt-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
+    },
+    {
+      "rank": 5,
+      "title": "『ブレスレット』(Silver925)",
+      "units": 1,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
