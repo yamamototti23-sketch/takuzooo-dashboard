@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-01T13:29:22+09:00",
+  "updatedAt": "2026-12-01T14:28:32+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91172801,
-    "orders": 3051,
-    "aov": 29883
+    "sales": 91222301,
+    "orders": 3052,
+    "aov": 29889
   },
   "month": {
-    "salesTotal": 220660,
-    "unitsTotal": 3,
-    "ordersTotal": 3,
+    "salesTotal": 270160,
+    "unitsTotal": 4,
+    "ordersTotal": 4,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2026-12-01",
-        "sales": 220660
+        "sales": 270160
       }
     ],
     "points_lastyear": [
@@ -34,20 +34,20 @@
     ]
   },
   "daily": {
-    "todayUnits": 3,
+    "todayUnits": 4,
     "yesterdayUnits": 36,
-    "todayOrders": 3,
+    "todayOrders": 4,
     "yesterdayOrders": 24,
-    "todaySales": 220660,
+    "todaySales": 270160,
     "yesterdaySales": 738804
   },
   "top5": [
     {
       "rank": 1,
-      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
+      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
       "units": 1,
-      "handle": "phantom-down-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
+      "handle": "takumu-ar-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 2,
@@ -58,24 +58,24 @@
     },
     {
       "rank": 3,
+      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
+      "units": 1,
+      "handle": "phantom-down-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
+    },
+    {
+      "rank": 4,
       "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
       "units": 1,
       "handle": "padded-check-shirt-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     },
     {
-      "rank": 4,
-      "title": "[DRAFT-LAYOUT] 「\"究極\"のグレーパンツ」~SMARTシリーズ",
-      "units": 0,
-      "handle": null,
-      "thumb": null
-    },
-    {
       "rank": 5,
-      "title": "「防水イージーパンツ」~RELAXシリーズ",
+      "title": "プラチナ『PLATINUMピアス』",
       "units": 0,
-      "handle": "waterproof-easy-pants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1cf702eef58fa10dff4f56a6541ae1f9.jpg?v=1776451570"
+      "handle": "platinum-earrings",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/11b06bb4e4df67d5fbdc4451ebf45427_1.jpg?v=1776451450"
     }
   ]
 }
