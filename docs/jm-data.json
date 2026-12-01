@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-01T18:29:25+09:00",
+  "updatedAt": "2026-12-01T19:26:59+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91238141,
-    "orders": 3053,
+    "sales": 91267841,
+    "orders": 3054,
     "aov": 29885
   },
   "month": {
-    "salesTotal": 286000,
-    "unitsTotal": 5,
-    "ordersTotal": 5,
+    "salesTotal": 315700,
+    "unitsTotal": 6,
+    "ordersTotal": 6,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2026-12-01",
-        "sales": 286000
+        "sales": 315700
       }
     ],
     "points_lastyear": [
@@ -34,48 +34,48 @@
     ]
   },
   "daily": {
-    "todayUnits": 5,
+    "todayUnits": 6,
     "yesterdayUnits": 36,
-    "todayOrders": 5,
+    "todayOrders": 6,
     "yesterdayOrders": 24,
-    "todaySales": 286000,
+    "todaySales": 315700,
     "yesterdaySales": 738804
   },
   "top5": [
     {
       "rank": 1,
-      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
       "units": 1,
-      "handle": "takumu-ar-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     },
     {
       "rank": 2,
-      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
-      "units": 1,
-      "handle": "one-wash-processed-coveralls",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
-    },
-    {
-      "rank": 3,
       "title": "『ブレスレット』(Silver925)",
       "units": 1,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     },
     {
+      "rank": 3,
+      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
+      "units": 1,
+      "handle": "one-wash-processed-coveralls",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
+    },
+    {
       "rank": 4,
+      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
+      "units": 1,
+      "handle": "takumu-ar-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
+    },
+    {
+      "rank": 5,
       "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
       "units": 1,
       "handle": "padded-check-shirt-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
-    },
-    {
-      "rank": 5,
-      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
-      "units": 1,
-      "handle": "phantom-down-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     }
   ]
 }
