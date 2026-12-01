@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-01T23:26:18+09:00",
+  "updatedAt": "2026-12-02T00:26:37+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91520401,
-    "orders": 3057,
-    "aov": 29938
+    "sales": 91598401,
+    "orders": 3058,
+    "aov": 29954
   },
   "month": {
-    "salesTotal": 568260,
-    "unitsTotal": 10,
-    "ordersTotal": 9,
-    "days": 1
+    "salesTotal": 646260,
+    "unitsTotal": 11,
+    "ordersTotal": 10,
+    "days": 2
   },
   "lastYear": {
-    "salesTotal": 691647,
-    "days": 1,
+    "salesTotal": 1409400,
+    "days": 2,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -24,22 +24,30 @@
       {
         "date": "2026-12-01",
         "sales": 568260
+      },
+      {
+        "date": "2026-12-02",
+        "sales": 78000
       }
     ],
     "points_lastyear": [
       {
         "date": "2025-12-01",
         "sales": 691647
+      },
+      {
+        "date": "2025-12-02",
+        "sales": 717753
       }
     ]
   },
   "daily": {
-    "todayUnits": 10,
-    "yesterdayUnits": 36,
-    "todayOrders": 9,
-    "yesterdayOrders": 24,
-    "todaySales": 568260,
-    "yesterdaySales": 738804
+    "todayUnits": 1,
+    "yesterdayUnits": 10,
+    "todayOrders": 1,
+    "yesterdayOrders": 9,
+    "todaySales": 78000,
+    "yesterdaySales": 568260
   },
   "top5": [
     {
@@ -65,17 +73,17 @@
     },
     {
       "rank": 4,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 1,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
-    },
-    {
-      "rank": 5,
       "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
       "units": 1,
       "handle": "one-wash-processed-coveralls",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
+    },
+    {
+      "rank": 5,
+      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "units": 1,
+      "handle": "padded-check-shirt-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     }
   ]
 }
