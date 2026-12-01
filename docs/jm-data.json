@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-02T07:26:14+09:00",
+  "updatedAt": "2026-12-02T08:23:18+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91624624,
-    "orders": 3059,
-    "aov": 29952
+    "sales": 91642334,
+    "orders": 3060,
+    "aov": 29948
   },
   "month": {
-    "salesTotal": 672483,
-    "unitsTotal": 12,
-    "ordersTotal": 11,
+    "salesTotal": 690193,
+    "unitsTotal": 13,
+    "ordersTotal": 12,
     "days": 2
   },
   "lastYear": {
@@ -27,7 +27,7 @@
       },
       {
         "date": "2026-12-02",
-        "sales": 104223
+        "sales": 121933
       }
     ],
     "points_lastyear": [
@@ -42,11 +42,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 3,
     "yesterdayUnits": 10,
-    "todayOrders": 2,
+    "todayOrders": 3,
     "yesterdayOrders": 9,
-    "todaySales": 104223,
+    "todaySales": 121933,
     "yesterdaySales": 568260
   },
   "top5": [
@@ -59,24 +59,24 @@
     },
     {
       "rank": 2,
+      "title": "『本革ボディーバッグ』（姫路レザー）",
+      "units": 2,
+      "handle": "stylish-genuine-leather-large-body-bag",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+    },
+    {
+      "rank": 3,
       "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
       "units": 2,
       "handle": "phantom-down-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
       "units": 2,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
-    },
-    {
-      "rank": 4,
-      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
-      "units": 1,
-      "handle": "padded-check-shirt-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     },
     {
       "rank": 5,
