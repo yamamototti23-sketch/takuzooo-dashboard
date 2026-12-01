@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-01T17:32:34+09:00",
+  "updatedAt": "2026-12-01T18:29:25+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91222301,
-    "orders": 3052,
-    "aov": 29889
+    "sales": 91238141,
+    "orders": 3053,
+    "aov": 29885
   },
   "month": {
-    "salesTotal": 270160,
-    "unitsTotal": 4,
-    "ordersTotal": 4,
+    "salesTotal": 286000,
+    "unitsTotal": 5,
+    "ordersTotal": 5,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2026-12-01",
-        "sales": 270160
+        "sales": 286000
       }
     ],
     "points_lastyear": [
@@ -34,11 +34,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 4,
+    "todayUnits": 5,
     "yesterdayUnits": 36,
-    "todayOrders": 4,
+    "todayOrders": 5,
     "yesterdayOrders": 24,
-    "todaySales": 270160,
+    "todaySales": 286000,
     "yesterdaySales": 738804
   },
   "top5": [
@@ -58,10 +58,10 @@
     },
     {
       "rank": 3,
-      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
+      "title": "『ブレスレット』(Silver925)",
       "units": 1,
-      "handle": "phantom-down-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     },
     {
       "rank": 4,
@@ -72,10 +72,10 @@
     },
     {
       "rank": 5,
-      "title": "プラチナ『PLATINUMピアス』",
-      "units": 0,
-      "handle": "platinum-earrings",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/11b06bb4e4df67d5fbdc4451ebf45427_1.jpg?v=1776451450"
+      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
+      "units": 1,
+      "handle": "phantom-down-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     }
   ]
 }
