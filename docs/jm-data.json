@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-01T08:20:05+09:00",
+  "updatedAt": "2026-12-01T09:56:08+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91113786,
-    "orders": 3048,
-    "aov": 29893
+    "sales": 91314976,
+    "orders": 3051,
+    "aov": 29930
   },
   "month": {
-    "salesTotal": 0,
-    "unitsTotal": 0,
-    "ordersTotal": 0,
+    "salesTotal": 220660,
+    "unitsTotal": 3,
+    "ordersTotal": 3,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2026-12-01",
-        "sales": 0
+        "sales": 220660
       }
     ],
     "points_lastyear": [
@@ -34,48 +34,48 @@
     ]
   },
   "daily": {
-    "todayUnits": 0,
+    "todayUnits": 3,
     "yesterdayUnits": 36,
-    "todayOrders": 0,
+    "todayOrders": 3,
     "yesterdayOrders": 24,
-    "todaySales": 0,
-    "yesterdaySales": 900449
+    "todaySales": 220660,
+    "yesterdaySales": 880979
   },
   "top5": [
     {
       "rank": 1,
-      "title": "k18『GOLD(金)ブレスレット』16cm",
-      "units": 0,
-      "handle": "gold-bracelet-16cm",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/16k18.jpg?v=1776451691"
+      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
+      "units": 1,
+      "handle": "phantom-down-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     },
     {
       "rank": 2,
-      "title": "『イヤホンケース』(防水レザー )",
-      "units": 0,
-      "handle": "earphone-case",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/6c96b8d2683dcbc80100a6be5a376393.png?v=1792469710"
+      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
+      "units": 1,
+      "handle": "one-wash-processed-coveralls",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
     },
     {
       "rank": 3,
-      "title": "プラチナ『PLATINUMピアス』",
-      "units": 0,
-      "handle": "platinum-earrings",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/11b06bb4e4df67d5fbdc4451ebf45427_1.jpg?v=1776451450"
+      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "units": 1,
+      "handle": "padded-check-shirt-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     },
     {
       "rank": 4,
-      "title": "非日常の旅をアップデートする「スクエアポーチ」",
+      "title": "[DRAFT-LAYOUT] 「\"究極\"のグレーパンツ」~SMARTシリーズ",
       "units": 0,
       "handle": null,
       "thumb": null
     },
     {
       "rank": 5,
-      "title": "【店舗限定】Tシャツ　インディゴ染め 〜RELAXシリーズ",
+      "title": "「防水イージーパンツ」~RELAXシリーズ",
       "units": 0,
-      "handle": "in-store-exclusive-t-shirt-indigo",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__22.jpg?v=1779610388"
+      "handle": "waterproof-easy-pants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1cf702eef58fa10dff4f56a6541ae1f9.jpg?v=1776451570"
     }
   ]
 }
