@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-02T12:30:15+09:00",
+  "updatedAt": "2026-12-02T13:29:30+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91642334,
-    "orders": 3060,
-    "aov": 29948
+    "sales": 91659714,
+    "orders": 3061,
+    "aov": 29944
   },
   "month": {
-    "salesTotal": 690193,
-    "unitsTotal": 13,
-    "ordersTotal": 12,
+    "salesTotal": 707573,
+    "unitsTotal": 14,
+    "ordersTotal": 13,
     "days": 2
   },
   "lastYear": {
@@ -23,11 +23,11 @@
     "points": [
       {
         "date": "2026-12-01",
-        "sales": 568260
+        "sales": 542960
       },
       {
         "date": "2026-12-02",
-        "sales": 121933
+        "sales": 164613
       }
     ],
     "points_lastyear": [
@@ -42,12 +42,12 @@
     ]
   },
   "daily": {
-    "todayUnits": 3,
+    "todayUnits": 4,
     "yesterdayUnits": 10,
-    "todayOrders": 3,
+    "todayOrders": 4,
     "yesterdayOrders": 9,
-    "todaySales": 121933,
-    "yesterdaySales": 568260
+    "todaySales": 164613,
+    "yesterdaySales": 542960
   },
   "top5": [
     {
@@ -66,24 +66,24 @@
     },
     {
       "rank": 3,
+      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "units": 2,
+      "handle": "padded-check-shirt-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
+    },
+    {
+      "rank": 4,
       "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
       "units": 2,
       "handle": "phantom-down-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
       "units": 2,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
-    },
-    {
-      "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 1,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
