@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-02T19:26:41+09:00",
+  "updatedAt": "2026-12-03T06:29:53+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91692934,
-    "orders": 3063,
-    "aov": 29936
+    "sales": 91993354,
+    "orders": 3072,
+    "aov": 29946
   },
   "month": {
-    "salesTotal": 740793,
-    "unitsTotal": 16,
-    "ordersTotal": 15,
-    "days": 2
+    "salesTotal": 1041213,
+    "unitsTotal": 25,
+    "ordersTotal": 24,
+    "days": 3
   },
   "lastYear": {
-    "salesTotal": 1409400,
-    "days": 2,
+    "salesTotal": 1880205,
+    "days": 3,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -27,7 +27,11 @@
       },
       {
         "date": "2026-12-02",
-        "sales": 212903
+        "sales": 381543
+      },
+      {
+        "date": "2026-12-03",
+        "sales": 131780
       }
     ],
     "points_lastyear": [
@@ -38,45 +42,49 @@
       {
         "date": "2025-12-02",
         "sales": 717753
+      },
+      {
+        "date": "2025-12-03",
+        "sales": 470805
       }
     ]
   },
   "daily": {
-    "todayUnits": 6,
-    "yesterdayUnits": 10,
-    "todayOrders": 6,
-    "yesterdayOrders": 9,
-    "todaySales": 212903,
-    "yesterdaySales": 527890
+    "todayUnits": 2,
+    "yesterdayUnits": 13,
+    "todayOrders": 2,
+    "yesterdayOrders": 13,
+    "todaySales": 131780,
+    "yesterdaySales": 381543
   },
   "top5": [
     {
       "rank": 1,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 3,
+      "units": 4,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
       "rank": 2,
+      "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
+      "units": 4,
+      "handle": "adult-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
+    },
+    {
+      "rank": 3,
+      "title": "『ネックレス』（Silver925）",
+      "units": 3,
+      "handle": "silver-necklace",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
+    },
+    {
+      "rank": 4,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
       "units": 2,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
-    },
-    {
-      "rank": 3,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
-      "units": 2,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
-    },
-    {
-      "rank": 4,
-      "title": "「\"幻\"ダウンジャケット」~RELAXシリーズ",
-      "units": 2,
-      "handle": "phantom-down-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/60_compressed_c55005c7-123f-4f8a-94c8-318e50d8dbd4.jpg?v=1786413039"
     },
     {
       "rank": 5,
