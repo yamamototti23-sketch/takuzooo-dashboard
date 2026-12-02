@@ -2,7 +2,7 @@ name: update-youtube-data
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # 30min, off-the-hour (skip-trigger対策・JM側とも分散)
+    - cron: "7,37 0-5,21-23 * * *"   # 30min, off-the-hour (skip-trigger対策・JM側とも分散)
   workflow_dispatch:
 
 permissions:

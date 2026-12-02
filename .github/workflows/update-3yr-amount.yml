@@ -2,8 +2,8 @@ name: Update 3yr amount (daily)
 
 on:
   schedule:
-    # 毎日 20:00 UTC = 05:00 JST (kiosk が参照する前に当日分更新完了させる)
-    - cron: '0 20 * * *'
+    # 毎日 21:05 UTC = 06:05 JST
+    - cron: '5 21 * * *'
   workflow_dispatch:  # 手動発火可
 
 concurrency:

@@ -2,8 +2,8 @@ name: Update 3yr count (daily)
 
 on:
   schedule:
-    # 毎日 20:05 UTC = 05:05 JST (金額版 05:00 と1分ずらして API 競合回避)
-    - cron: '5 20 * * *'
+    # 毎日 21:10 UTC = 06:10 JST (金額版 06:05 と5分ずらして API 競合回避)
+    - cron: '10 21 * * *'
   workflow_dispatch:
 
 concurrency:
