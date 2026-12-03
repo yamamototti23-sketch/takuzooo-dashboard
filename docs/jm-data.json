@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-03T08:28:53+09:00",
+  "updatedAt": "2026-12-03T09:59:34+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 91993354,
-    "orders": 3072,
-    "aov": 29946
+    "sales": 92037035,
+    "orders": 3073,
+    "aov": 29950
   },
   "month": {
-    "salesTotal": 1041213,
-    "unitsTotal": 25,
-    "ordersTotal": 24,
+    "salesTotal": 1084894,
+    "unitsTotal": 26,
+    "ordersTotal": 25,
     "days": 3
   },
   "lastYear": {
@@ -31,7 +31,7 @@
       },
       {
         "date": "2026-12-03",
-        "sales": 131780
+        "sales": 175461
       }
     ],
     "points_lastyear": [
@@ -50,11 +50,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 3,
     "yesterdayUnits": 13,
-    "todayOrders": 2,
+    "todayOrders": 3,
     "yesterdayOrders": 13,
-    "todaySales": 131780,
+    "todaySales": 175461,
     "yesterdaySales": 381543
   },
   "top5": [
@@ -81,17 +81,17 @@
     },
     {
       "rank": 4,
-      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 2,
-      "handle": "takumu-ar-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
-    },
-    {
-      "rank": 5,
       "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
       "units": 2,
       "handle": "padded-check-shirt-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
+    },
+    {
+      "rank": 5,
+      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
+      "units": 2,
+      "handle": "takumu-ar-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     }
   ]
 }
