@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-04T14:25:31+09:00",
+  "updatedAt": "2026-12-05T06:23:04+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 92250255,
-    "orders": 3082,
-    "aov": 29932
+    "sales": 92972885,
+    "orders": 3097,
+    "aov": 30020
   },
   "month": {
-    "salesTotal": 1298114,
-    "unitsTotal": 37,
-    "ordersTotal": 34,
-    "days": 4
+    "salesTotal": 2020744,
+    "unitsTotal": 53,
+    "ordersTotal": 49,
+    "days": 5
   },
   "lastYear": {
-    "salesTotal": 2060825,
-    "days": 4,
+    "salesTotal": 2259411,
+    "days": 5,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -35,7 +35,11 @@
       },
       {
         "date": "2026-12-04",
-        "sales": 217140
+        "sales": 793745
+      },
+      {
+        "date": "2026-12-05",
+        "sales": 146025
       }
     ],
     "points_lastyear": [
@@ -54,52 +58,56 @@
       {
         "date": "2025-12-04",
         "sales": 180620
+      },
+      {
+        "date": "2025-12-05",
+        "sales": 198586
       }
     ]
   },
   "daily": {
-    "todayUnits": 7,
-    "yesterdayUnits": 7,
-    "todayOrders": 5,
-    "yesterdayOrders": 7,
-    "todaySales": 217140,
-    "yesterdaySales": 240111
+    "todayUnits": 3,
+    "yesterdayUnits": 20,
+    "todayOrders": 3,
+    "yesterdayOrders": 17,
+    "todaySales": 146025,
+    "yesterdaySales": 793745
   },
   "top5": [
     {
       "rank": 1,
+      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
+      "units": 15,
+      "handle": "takumu-ar-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
+    },
+    {
+      "rank": 2,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
       "units": 8,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "『ネックレス』（Silver925）",
+      "units": 6,
+      "handle": "silver-necklace",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
+    },
+    {
+      "rank": 4,
       "title": "『本革ボディーバッグ』（姫路レザー）",
       "units": 5,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
-      "rank": 3,
-      "title": "『ネックレス』（Silver925）",
-      "units": 5,
-      "handle": "silver-necklace",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
-    },
-    {
-      "rank": 4,
-      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 3,
-      "handle": "takumu-ar-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
-    },
-    {
       "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
       "units": 3,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     }
   ]
 }
