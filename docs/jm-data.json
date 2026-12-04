@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-04T08:27:09+09:00",
+  "updatedAt": "2026-12-04T10:13:52+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 92139155,
-    "orders": 3079,
-    "aov": 29925
+    "sales": 92298875,
+    "orders": 3082,
+    "aov": 29948
   },
   "month": {
-    "salesTotal": 1187014,
-    "unitsTotal": 32,
-    "ordersTotal": 31,
+    "salesTotal": 1346734,
+    "unitsTotal": 37,
+    "ordersTotal": 34,
     "days": 4
   },
   "lastYear": {
@@ -35,7 +35,7 @@
       },
       {
         "date": "2026-12-04",
-        "sales": 57420
+        "sales": 217140
       }
     ],
     "points_lastyear": [
@@ -58,34 +58,34 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 7,
     "yesterdayUnits": 7,
-    "todayOrders": 2,
+    "todayOrders": 5,
     "yesterdayOrders": 7,
-    "todaySales": 57420,
+    "todaySales": 217140,
     "yesterdaySales": 288731
   },
   "top5": [
     {
       "rank": 1,
+      "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
+      "units": 8,
+      "handle": "adult-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
+    },
+    {
+      "rank": 2,
       "title": "『本革ボディーバッグ』（姫路レザー）",
       "units": 5,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "『ネックレス』（Silver925）",
       "units": 5,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
-    },
-    {
-      "rank": 3,
-      "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 5,
-      "handle": "adult-knit",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
       "rank": 4,
@@ -97,7 +97,7 @@
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 2,
+      "units": 3,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
