@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-05T09:42:08+09:00",
+  "updatedAt": "2026-12-05T10:23:53+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 93178460,
-    "orders": 3102,
-    "aov": 30038
+    "sales": 93257660,
+    "orders": 3104,
+    "aov": 30044
   },
   "month": {
-    "salesTotal": 2226319,
-    "unitsTotal": 58,
-    "ordersTotal": 54,
+    "salesTotal": 2305519,
+    "unitsTotal": 60,
+    "ordersTotal": 56,
     "days": 5
   },
   "lastYear": {
@@ -39,7 +39,7 @@
       },
       {
         "date": "2026-12-05",
-        "sales": 351600
+        "sales": 430800
       }
     ],
     "points_lastyear": [
@@ -66,18 +66,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 8,
+    "todayUnits": 10,
     "yesterdayUnits": 20,
-    "todayOrders": 8,
+    "todayOrders": 10,
     "yesterdayOrders": 17,
-    "todaySales": 351600,
+    "todaySales": 430800,
     "yesterdaySales": 793745
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 17,
+      "units": 18,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -104,10 +104,10 @@
     },
     {
       "rank": 5,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
       "units": 3,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+      "handle": "one-wash-processed-coveralls",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
     }
   ]
 }
