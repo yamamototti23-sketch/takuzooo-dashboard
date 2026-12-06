@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-06T13:25:05+09:00",
+  "updatedAt": "2026-12-06T14:23:52+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 94340652,
-    "orders": 3131,
-    "aov": 30131
+    "sales": 94397782,
+    "orders": 3134,
+    "aov": 30121
   },
   "month": {
-    "salesTotal": 3388511,
-    "unitsTotal": 90,
-    "ordersTotal": 83,
+    "salesTotal": 3445641,
+    "unitsTotal": 93,
+    "ordersTotal": 86,
     "days": 6
   },
   "lastYear": {
@@ -43,7 +43,7 @@
       },
       {
         "date": "2026-12-06",
-        "sales": 344130
+        "sales": 401260
       }
     ],
     "points_lastyear": [
@@ -74,11 +74,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 11,
+    "todayUnits": 14,
     "yesterdayUnits": 29,
-    "todayOrders": 10,
+    "todayOrders": 13,
     "yesterdayOrders": 27,
-    "todaySales": 344130,
+    "todaySales": 401260,
     "yesterdaySales": 1169662
   },
   "top5": [
@@ -92,23 +92,23 @@
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 16,
+      "units": 17,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 3,
+      "title": "『本革ボディーバッグ』（姫路レザー）",
+      "units": 10,
+      "handle": "stylish-genuine-leather-large-body-bag",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+    },
+    {
+      "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
       "units": 9,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
-    },
-    {
-      "rank": 4,
-      "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 8,
-      "handle": "stylish-genuine-leather-large-body-bag",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
       "rank": 5,
