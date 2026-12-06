@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-07T07:22:52+09:00",
+  "updatedAt": "2026-12-07T08:22:54+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 94801009,
-    "orders": 3147,
-    "aov": 30124
+    "sales": 94894925,
+    "orders": 3150,
+    "aov": 30125
   },
   "month": {
-    "salesTotal": 3848868,
-    "unitsTotal": 108,
-    "ordersTotal": 99,
+    "salesTotal": 3942784,
+    "unitsTotal": 111,
+    "ordersTotal": 102,
     "days": 7
   },
   "lastYear": {
@@ -47,7 +47,7 @@
       },
       {
         "date": "2026-12-07",
-        "sales": 58780
+        "sales": 152696
       }
     ],
     "points_lastyear": [
@@ -82,18 +82,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 5,
     "yesterdayUnits": 27,
-    "todayOrders": 2,
+    "todayOrders": 5,
     "yesterdayOrders": 24,
-    "todaySales": 58780,
+    "todaySales": 152696,
     "yesterdaySales": 795207
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 30,
+      "units": 31,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -106,24 +106,24 @@
     },
     {
       "rank": 3,
+      "title": "『本革ボディーバッグ』（姫路レザー）",
+      "units": 12,
+      "handle": "stylish-genuine-leather-large-body-bag",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+    },
+    {
+      "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
       "units": 11,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
-      "rank": 4,
-      "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 11,
-      "handle": "stylish-genuine-leather-large-body-bag",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
-    },
-    {
       "rank": 5,
-      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
-      "units": 4,
-      "handle": "one-wash-processed-coveralls",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
+      "title": "『ブレスレット』(Silver925)",
+      "units": 5,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
