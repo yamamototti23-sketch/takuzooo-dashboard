@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-06T12:26:50+09:00",
+  "updatedAt": "2026-12-06T13:25:05+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 94273677,
-    "orders": 3129,
-    "aov": 30129
+    "sales": 94340652,
+    "orders": 3131,
+    "aov": 30131
   },
   "month": {
-    "salesTotal": 3321536,
-    "unitsTotal": 88,
-    "ordersTotal": 81,
+    "salesTotal": 3388511,
+    "unitsTotal": 90,
+    "ordersTotal": 83,
     "days": 6
   },
   "lastYear": {
@@ -43,7 +43,7 @@
       },
       {
         "date": "2026-12-06",
-        "sales": 277155
+        "sales": 344130
       }
     ],
     "points_lastyear": [
@@ -74,25 +74,25 @@
     ]
   },
   "daily": {
-    "todayUnits": 9,
+    "todayUnits": 11,
     "yesterdayUnits": 29,
-    "todayOrders": 8,
+    "todayOrders": 10,
     "yesterdayOrders": 27,
-    "todaySales": 277155,
+    "todaySales": 344130,
     "yesterdaySales": 1169662
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 27,
+      "units": 28,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 15,
+      "units": 16,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
