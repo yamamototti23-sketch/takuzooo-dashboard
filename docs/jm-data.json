@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-06T10:22:56+09:00",
+  "updatedAt": "2026-12-06T11:27:40+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 94219917,
-    "orders": 3127,
-    "aov": 30131
+    "sales": 94273677,
+    "orders": 3129,
+    "aov": 30129
   },
   "month": {
-    "salesTotal": 3267776,
-    "unitsTotal": 85,
-    "ordersTotal": 79,
+    "salesTotal": 3321536,
+    "unitsTotal": 88,
+    "ordersTotal": 81,
     "days": 6
   },
   "lastYear": {
@@ -43,7 +43,7 @@
       },
       {
         "date": "2026-12-06",
-        "sales": 223395
+        "sales": 277155
       }
     ],
     "points_lastyear": [
@@ -74,11 +74,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 6,
+    "todayUnits": 9,
     "yesterdayUnits": 29,
-    "todayOrders": 6,
+    "todayOrders": 8,
     "yesterdayOrders": 27,
-    "todaySales": 223395,
+    "todaySales": 277155,
     "yesterdaySales": 1169662
   },
   "top5": [
@@ -92,7 +92,7 @@
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 13,
+      "units": 15,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -112,10 +112,10 @@
     },
     {
       "rank": 5,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "title": "『カバーオール』(ワンウォッシュ加工)~SMARTシリーズ",
       "units": 4,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+      "handle": "one-wash-processed-coveralls",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_ba4fda67-6830-4782-a559-6618bc05ab07.jpg?v=1779610392"
     }
   ]
 }
