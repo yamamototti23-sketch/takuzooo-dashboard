@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-07T14:27:05+09:00",
+  "updatedAt": "2026-12-08T06:23:38+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 94863135,
-    "orders": 3151,
-    "aov": 30106
+    "sales": 95196937,
+    "orders": 3161,
+    "aov": 30116
   },
   "month": {
-    "salesTotal": 3910994,
-    "unitsTotal": 112,
-    "ordersTotal": 103,
-    "days": 7
+    "salesTotal": 4244796,
+    "unitsTotal": 122,
+    "ordersTotal": 113,
+    "days": 8
   },
   "lastYear": {
-    "salesTotal": 2790051,
-    "days": 7,
+    "salesTotal": 3294076,
+    "days": 8,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -47,7 +47,11 @@
       },
       {
         "date": "2026-12-07",
-        "sales": 170406
+        "sales": 504208
+      },
+      {
+        "date": "2026-12-08",
+        "sales": 0
       }
     ],
     "points_lastyear": [
@@ -78,22 +82,26 @@
       {
         "date": "2025-12-07",
         "sales": 289740
+      },
+      {
+        "date": "2025-12-08",
+        "sales": 504025
       }
     ]
   },
   "daily": {
-    "todayUnits": 6,
-    "yesterdayUnits": 27,
-    "todayOrders": 6,
-    "yesterdayOrders": 24,
-    "todaySales": 170406,
-    "yesterdaySales": 745707
+    "todayUnits": 0,
+    "yesterdayUnits": 16,
+    "todayOrders": 0,
+    "yesterdayOrders": 16,
+    "todaySales": 0,
+    "yesterdaySales": 504208
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 31,
+      "units": 33,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -107,21 +115,21 @@
     {
       "rank": 3,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 13,
+      "units": 14,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
       "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 11,
+      "units": 12,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 5,
+      "units": 6,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
