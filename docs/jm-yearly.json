@@ -1,6 +1,6 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-08T06:01:27+09:00",
+  "updatedAt": "2026-12-09T06:01:36+09:00",
   "definition": "移動年計 (rolling 12M) = 当該月末の直近12ヶ月合計。売上=BASE+Shopify、営業利益=freee (2023-06〜)。当月は partial (期首〜昨日累計)。",
   "months": [
     {
@@ -528,26 +528,26 @@
       "monthly_sales": 16374514,
       "rolling12m": 204549228,
       "rolling12m_prev": 170592721,
-      "monthly_profit": -5083432,
-      "rolling12m_profit": 22292205
+      "monthly_profit": -5092167,
+      "rolling12m_profit": 22283470
     },
     {
       "month": "2026-11",
       "monthly_sales": 23623946,
       "rolling12m": 209065876,
       "rolling12m_prev": 172759619,
-      "monthly_profit": 15083414,
-      "rolling12m_profit": 46567416
+      "monthly_profit": 7937291,
+      "rolling12m_profit": 39412558
     },
     {
       "month": "2026-12",
-      "monthly_sales": 4194746,
+      "monthly_sales": 4439148,
       "rolling12m": null,
       "rolling12m_prev": 185189558,
-      "monthly_profit": -1538924,
+      "monthly_profit": -1696369,
       "rolling12m_profit": null,
       "is_partial": true,
-      "partial_end_date": "2026-12-07"
+      "partial_end_date": "2026-12-08"
     }
   ],
   "latest": {
@@ -556,18 +556,18 @@
     "rolling12m_prev": 185189558,
     "yoy_pct": 21.0,
     "rolling12m_profit": null,
-    "monthly_profit": -1538924,
+    "monthly_profit": -1696369,
     "is_partial": true,
-    "partial_end_date": "2026-12-07",
+    "partial_end_date": "2026-12-08",
     "term_label": "今期",
     "term_start_month": "2026-06",
     "term_end_month": "2026-12",
-    "term_sales_sum": 94974019,
-    "term_profit_sum": -601290,
+    "term_sales_sum": 95218421,
+    "term_profit_sum": -7913593,
     "term_prev_start_month": "2025-06",
     "term_prev_end_month": "2025-12",
     "term_prev_sales_sum": 123143068,
     "term_prev_profit_sum": -15845620,
-    "term_yoy_pct": -22.9
+    "term_yoy_pct": -22.7
   }
 }
