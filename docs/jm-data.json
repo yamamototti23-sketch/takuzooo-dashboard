@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-08T14:24:26+09:00",
+  "updatedAt": "2026-12-09T06:23:40+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 95079898,
-    "orders": 3164,
-    "aov": 30051
+    "sales": 95209680,
+    "orders": 3170,
+    "aov": 30035
   },
   "month": {
-    "salesTotal": 4127757,
-    "unitsTotal": 126,
-    "ordersTotal": 116,
-    "days": 8
+    "salesTotal": 4257539,
+    "unitsTotal": 133,
+    "ordersTotal": 122,
+    "days": 9
   },
   "lastYear": {
-    "salesTotal": 3294076,
-    "days": 8,
+    "salesTotal": 3478326,
+    "days": 9,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -47,11 +47,15 @@
       },
       {
         "date": "2026-12-07",
-        "sales": 261509
+        "sales": 163389
       },
       {
         "date": "2026-12-08",
-        "sales": 125660
+        "sales": 330462
+      },
+      {
+        "date": "2026-12-09",
+        "sales": 23100
       }
     ],
     "points_lastyear": [
@@ -86,16 +90,20 @@
       {
         "date": "2025-12-08",
         "sales": 504025
+      },
+      {
+        "date": "2025-12-09",
+        "sales": 184250
       }
     ]
   },
   "daily": {
-    "todayUnits": 4,
-    "yesterdayUnits": 16,
-    "todayOrders": 3,
-    "yesterdayOrders": 16,
-    "todaySales": 125660,
-    "yesterdaySales": 261509
+    "todayUnits": 1,
+    "yesterdayUnits": 10,
+    "todayOrders": 1,
+    "yesterdayOrders": 8,
+    "todaySales": 23100,
+    "yesterdaySales": 330462
   },
   "top5": [
     {
@@ -108,7 +116,7 @@
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 23,
+      "units": 25,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -128,10 +136,10 @@
     },
     {
       "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 6,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "units": 7,
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     }
   ]
 }
