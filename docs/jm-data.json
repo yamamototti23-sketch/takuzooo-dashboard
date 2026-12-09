@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-10T07:24:59+09:00",
+  "updatedAt": "2026-12-10T08:24:35+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 95399829,
-    "orders": 3178,
-    "aov": 30019
+    "sales": 95468359,
+    "orders": 3180,
+    "aov": 30021
   },
   "month": {
-    "salesTotal": 4447688,
-    "unitsTotal": 142,
-    "ordersTotal": 130,
+    "salesTotal": 4516218,
+    "unitsTotal": 144,
+    "ordersTotal": 132,
     "days": 10
   },
   "lastYear": {
@@ -59,7 +59,7 @@
       },
       {
         "date": "2026-12-10",
-        "sales": 65615
+        "sales": 134145
       }
     ],
     "points_lastyear": [
@@ -106,11 +106,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 4,
     "yesterdayUnits": 8,
-    "todayOrders": 2,
+    "todayOrders": 4,
     "yesterdayOrders": 7,
-    "todaySales": 65615,
+    "todaySales": 134145,
     "yesterdaySales": 197134
   },
   "top5": [
@@ -138,16 +138,16 @@
     {
       "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 12,
+      "units": 13,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
       "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
       "units": 7,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     }
   ]
 }
