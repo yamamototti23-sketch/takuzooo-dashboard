@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-10T14:29:35+09:00",
+  "updatedAt": "2026-12-11T06:26:18+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 95533699,
-    "orders": 3182,
-    "aov": 30023
+    "sales": 95880364,
+    "orders": 3189,
+    "aov": 30066
   },
   "month": {
-    "salesTotal": 4581558,
-    "unitsTotal": 146,
-    "ordersTotal": 134,
-    "days": 10
+    "salesTotal": 4928223,
+    "unitsTotal": 153,
+    "ordersTotal": 141,
+    "days": 11
   },
   "lastYear": {
-    "salesTotal": 3724176,
-    "days": 10,
+    "salesTotal": 3917006,
+    "days": 11,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -59,7 +59,11 @@
       },
       {
         "date": "2026-12-10",
-        "sales": 199485
+        "sales": 452100
+      },
+      {
+        "date": "2026-12-11",
+        "sales": 94050
       }
     ],
     "points_lastyear": [
@@ -102,22 +106,26 @@
       {
         "date": "2025-12-10",
         "sales": 245850
+      },
+      {
+        "date": "2025-12-11",
+        "sales": 192830
       }
     ]
   },
   "daily": {
-    "todayUnits": 6,
-    "yesterdayUnits": 8,
-    "todayOrders": 6,
-    "yesterdayOrders": 7,
-    "todaySales": 199485,
-    "yesterdaySales": 197134
+    "todayUnits": 2,
+    "yesterdayUnits": 11,
+    "todayOrders": 2,
+    "yesterdayOrders": 11,
+    "todaySales": 94050,
+    "yesterdaySales": 452100
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 37,
+      "units": 39,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -138,14 +146,14 @@
     {
       "rank": 4,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 13,
+      "units": 14,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     },
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 8,
+      "units": 9,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
