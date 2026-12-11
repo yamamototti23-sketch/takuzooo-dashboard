@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-12T06:24:52+09:00",
+  "updatedAt": "2026-12-12T07:26:16+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 96862308,
-    "orders": 3210,
-    "aov": 30175
+    "sales": 96896118,
+    "orders": 3211,
+    "aov": 30176
   },
   "month": {
-    "salesTotal": 5910167,
-    "unitsTotal": 175,
-    "ordersTotal": 162,
+    "salesTotal": 5943977,
+    "unitsTotal": 177,
+    "ordersTotal": 163,
     "days": 12
   },
   "lastYear": {
@@ -67,7 +67,7 @@
       },
       {
         "date": "2026-12-12",
-        "sales": 223740
+        "sales": 257550
       }
     ],
     "points_lastyear": [
@@ -122,11 +122,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 4,
+    "todayUnits": 6,
     "yesterdayUnits": 20,
-    "todayOrders": 4,
+    "todayOrders": 5,
     "yesterdayOrders": 19,
-    "todaySales": 223740,
+    "todaySales": 257550,
     "yesterdaySales": 852254
   },
   "top5": [
@@ -140,7 +140,7 @@
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 30,
+      "units": 31,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -160,10 +160,10 @@
     },
     {
       "rank": 5,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "title": "『ブレスレット』(Silver925)",
       "units": 10,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
