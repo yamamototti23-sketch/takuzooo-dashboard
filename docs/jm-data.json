@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-12T14:27:58+09:00",
+  "updatedAt": "2026-12-13T06:25:22+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 97009718,
-    "orders": 3215,
-    "aov": 30174
+    "sales": 97316848,
+    "orders": 3226,
+    "aov": 30166
   },
   "month": {
-    "salesTotal": 6057577,
-    "unitsTotal": 181,
-    "ordersTotal": 167,
-    "days": 12
+    "salesTotal": 6364707,
+    "unitsTotal": 192,
+    "ordersTotal": 178,
+    "days": 13
   },
   "lastYear": {
-    "salesTotal": 4358326,
-    "days": 12,
+    "salesTotal": 18832254,
+    "days": 13,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -67,7 +67,11 @@
       },
       {
         "date": "2026-12-12",
-        "sales": 371150
+        "sales": 678280
+      },
+      {
+        "date": "2026-12-13",
+        "sales": 0
       }
     ],
     "points_lastyear": [
@@ -118,29 +122,33 @@
       {
         "date": "2025-12-12",
         "sales": 441320
+      },
+      {
+        "date": "2025-12-13",
+        "sales": 14473928
       }
     ]
   },
   "daily": {
-    "todayUnits": 10,
-    "yesterdayUnits": 20,
-    "todayOrders": 9,
-    "yesterdayOrders": 19,
-    "todaySales": 371150,
-    "yesterdaySales": 852254
+    "todayUnits": 0,
+    "yesterdayUnits": 21,
+    "todayOrders": 0,
+    "yesterdayOrders": 20,
+    "todaySales": 0,
+    "yesterdaySales": 678280
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 43,
+      "units": 45,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 33,
+      "units": 36,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -160,10 +168,10 @@
     },
     {
       "rank": 5,
-      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
-      "units": 10,
-      "handle": "graypants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+      "title": "『ブレスレット』(Silver925)",
+      "units": 12,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
