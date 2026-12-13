@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-13T14:27:14+09:00",
+  "updatedAt": "2026-12-14T06:25:14+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 97405300,
-    "orders": 3229,
-    "aov": 30166
+    "sales": 97788319,
+    "orders": 3242,
+    "aov": 30163
   },
   "month": {
-    "salesTotal": 6453159,
-    "unitsTotal": 195,
-    "ordersTotal": 181,
-    "days": 13
+    "salesTotal": 6836178,
+    "unitsTotal": 209,
+    "ordersTotal": 194,
+    "days": 14
   },
   "lastYear": {
-    "salesTotal": 18832254,
-    "days": 13,
+    "salesTotal": 20347223,
+    "days": 14,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -71,7 +71,11 @@
       },
       {
         "date": "2026-12-13",
-        "sales": 88452
+        "sales": 441771
+      },
+      {
+        "date": "2026-12-14",
+        "sales": 29700
       }
     ],
     "points_lastyear": [
@@ -126,36 +130,40 @@
       {
         "date": "2025-12-13",
         "sales": 14473928
+      },
+      {
+        "date": "2025-12-14",
+        "sales": 1514969
       }
     ]
   },
   "daily": {
-    "todayUnits": 3,
-    "yesterdayUnits": 21,
-    "todayOrders": 3,
-    "yesterdayOrders": 20,
-    "todaySales": 88452,
-    "yesterdaySales": 678280
+    "todayUnits": 1,
+    "yesterdayUnits": 16,
+    "todayOrders": 1,
+    "yesterdayOrders": 15,
+    "todaySales": 29700,
+    "yesterdaySales": 441771
   },
   "top5": [
     {
       "rank": 1,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 46,
+      "units": 48,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 2,
       "title": "『ネックレス』（Silver925）",
-      "units": 38,
+      "units": 41,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 3,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 18,
+      "units": 20,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
@@ -169,7 +177,7 @@
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 12,
+      "units": 14,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
