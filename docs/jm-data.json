@@ -1,15 +1,15 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-15T10:30:05+09:00",
+  "updatedAt": "2026-12-15T11:33:47+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 98084654,
+    "sales": 98060619,
     "orders": 3254,
-    "aov": 30143
+    "aov": 30135
   },
   "month": {
-    "salesTotal": 7132513,
+    "salesTotal": 7108478,
     "unitsTotal": 223,
     "ordersTotal": 206,
     "days": 15
@@ -75,7 +75,7 @@
       },
       {
         "date": "2026-12-14",
-        "sales": 224905
+        "sales": 200870
       },
       {
         "date": "2026-12-15",
@@ -151,7 +151,7 @@
     "todayOrders": 4,
     "yesterdayOrders": 9,
     "todaySales": 121080,
-    "yesterdaySales": 224905
+    "yesterdaySales": 200870
   },
   "top5": [
     {
