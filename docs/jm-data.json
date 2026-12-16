@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-16T14:23:31+09:00",
+  "updatedAt": "2026-12-17T06:23:41+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 98887750,
-    "orders": 3273,
-    "aov": 30213
+    "sales": 100958672,
+    "orders": 3313,
+    "aov": 30473
   },
   "month": {
-    "salesTotal": 7935609,
-    "unitsTotal": 251,
-    "ordersTotal": 225,
-    "days": 16
+    "salesTotal": 10006531,
+    "unitsTotal": 306,
+    "ordersTotal": 265,
+    "days": 17
   },
   "lastYear": {
-    "salesTotal": 22739880,
-    "days": 16,
+    "salesTotal": 23323435,
+    "days": 17,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -83,7 +83,11 @@
       },
       {
         "date": "2026-12-16",
-        "sales": 147880
+        "sales": 2055452
+      },
+      {
+        "date": "2026-12-17",
+        "sales": 163350
       }
     ],
     "points_lastyear": [
@@ -150,22 +154,26 @@
       {
         "date": "2025-12-16",
         "sales": 1090942
+      },
+      {
+        "date": "2025-12-17",
+        "sales": 583555
       }
     ]
   },
   "daily": {
-    "todayUnits": 5,
-    "yesterdayUnits": 27,
-    "todayOrders": 5,
-    "yesterdayOrders": 18,
-    "todaySales": 147880,
-    "yesterdaySales": 800331
+    "todayUnits": 4,
+    "yesterdayUnits": 56,
+    "todayOrders": 4,
+    "yesterdayOrders": 41,
+    "todaySales": 163350,
+    "yesterdaySales": 2055452
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 55,
+      "units": 61,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -179,21 +187,21 @@
     {
       "rank": 3,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 22,
+      "units": 23,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
     {
       "rank": 4,
       "title": "『ブレスレット』(Silver925)",
-      "units": 17,
+      "units": 18,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     },
     {
       "rank": 5,
       "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 15,
+      "units": 17,
       "handle": "adult-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     }
