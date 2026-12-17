@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-17T11:25:44+09:00",
+  "updatedAt": "2026-12-17T12:23:17+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 101217848,
-    "orders": 3320,
-    "aov": 30487
+    "sales": 101237798,
+    "orders": 3321,
+    "aov": 30484
   },
   "month": {
-    "salesTotal": 10265707,
-    "unitsTotal": 314,
-    "ordersTotal": 272,
+    "salesTotal": 10285657,
+    "unitsTotal": 315,
+    "ordersTotal": 273,
     "days": 17
   },
   "lastYear": {
@@ -87,7 +87,7 @@
       },
       {
         "date": "2026-12-17",
-        "sales": 464657
+        "sales": 484607
       }
     ],
     "points_lastyear": [
@@ -162,18 +162,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 12,
+    "todayUnits": 13,
     "yesterdayUnits": 56,
-    "todayOrders": 11,
+    "todayOrders": 12,
     "yesterdayOrders": 41,
-    "todaySales": 464657,
+    "todaySales": 484607,
     "yesterdaySales": 2013321
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 61,
+      "units": 62,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
