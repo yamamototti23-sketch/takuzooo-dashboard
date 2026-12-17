@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-17T08:22:10+09:00",
+  "updatedAt": "2026-12-17T09:38:35+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 101014794,
-    "orders": 3314,
-    "aov": 30481
+    "sales": 101060994,
+    "orders": 3315,
+    "aov": 30486
   },
   "month": {
-    "salesTotal": 10062653,
-    "unitsTotal": 307,
-    "ordersTotal": 266,
+    "salesTotal": 10108853,
+    "unitsTotal": 308,
+    "ordersTotal": 267,
     "days": 17
   },
   "lastYear": {
@@ -87,7 +87,7 @@
       },
       {
         "date": "2026-12-17",
-        "sales": 219472
+        "sales": 265672
       }
     ],
     "points_lastyear": [
@@ -162,11 +162,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 5,
+    "todayUnits": 6,
     "yesterdayUnits": 56,
-    "todayOrders": 5,
+    "todayOrders": 6,
     "yesterdayOrders": 41,
-    "todaySales": 219472,
+    "todaySales": 265672,
     "yesterdaySales": 2055452
   },
   "top5": [
@@ -193,17 +193,17 @@
     },
     {
       "rank": 4,
+      "title": "防水イージー中綿パンツ~RELAXシリーズ",
+      "units": 18,
+      "handle": "waterproof-insulated-easy-pants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
+    },
+    {
+      "rank": 5,
       "title": "『ブレスレット』(Silver925)",
       "units": 18,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
-    },
-    {
-      "rank": 5,
-      "title": "『レイヤードニット』オーガニックコットン~SMARTシリーズ",
-      "units": 17,
-      "handle": "adult-knit",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1d16aa44369136913b1c5d7a3dc39035_5e247586-4c75-46af-8a48-a6f4e5e6de0e.jpg?v=1776451571"
     }
   ]
 }
