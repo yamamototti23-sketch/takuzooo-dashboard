@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-17T14:24:01+09:00",
+  "updatedAt": "2026-12-18T06:23:13+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 101267498,
-    "orders": 3322,
-    "aov": 30484
+    "sales": 102396220,
+    "orders": 3350,
+    "aov": 30566
   },
   "month": {
-    "salesTotal": 10315357,
-    "unitsTotal": 316,
-    "ordersTotal": 274,
-    "days": 17
+    "salesTotal": 11444079,
+    "unitsTotal": 347,
+    "ordersTotal": 302,
+    "days": 18
   },
   "lastYear": {
-    "salesTotal": 23323435,
-    "days": 17,
+    "salesTotal": 24048943,
+    "days": 18,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -87,7 +87,11 @@
       },
       {
         "date": "2026-12-17",
-        "sales": 514307
+        "sales": 1518707
+      },
+      {
+        "date": "2026-12-18",
+        "sales": 124322
       }
     ],
     "points_lastyear": [
@@ -158,22 +162,26 @@
       {
         "date": "2025-12-17",
         "sales": 583555
+      },
+      {
+        "date": "2025-12-18",
+        "sales": 725508
       }
     ]
   },
   "daily": {
-    "todayUnits": 14,
-    "yesterdayUnits": 56,
-    "todayOrders": 13,
-    "yesterdayOrders": 41,
-    "todaySales": 514307,
-    "yesterdaySales": 2013321
+    "todayUnits": 3,
+    "yesterdayUnits": 42,
+    "todayOrders": 2,
+    "yesterdayOrders": 39,
+    "todaySales": 124322,
+    "yesterdaySales": 1518707
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 62,
+      "units": 64,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -186,22 +194,22 @@
     },
     {
       "rank": 3,
-      "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 23,
-      "handle": "stylish-genuine-leather-large-body-bag",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
-    },
-    {
-      "rank": 4,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 19,
+      "units": 25,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
     {
+      "rank": 4,
+      "title": "『本革ボディーバッグ』（姫路レザー）",
+      "units": 24,
+      "handle": "stylish-genuine-leather-large-body-bag",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+    },
+    {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 18,
+      "units": 19,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
