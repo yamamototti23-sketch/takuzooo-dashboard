@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-18T14:23:39+09:00",
+  "updatedAt": "2026-12-19T06:22:55+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 102670534,
-    "orders": 3359,
-    "aov": 30566
+    "sales": 103717671,
+    "orders": 3376,
+    "aov": 30722
   },
   "month": {
-    "salesTotal": 11718393,
-    "unitsTotal": 357,
-    "ordersTotal": 311,
-    "days": 18
+    "salesTotal": 12765530,
+    "unitsTotal": 377,
+    "ordersTotal": 328,
+    "days": 19
   },
   "lastYear": {
-    "salesTotal": 24048943,
-    "days": 18,
+    "salesTotal": 24664283,
+    "days": 19,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -91,7 +91,11 @@
       },
       {
         "date": "2026-12-18",
-        "sales": 472886
+        "sales": 1520023
+      },
+      {
+        "date": "2026-12-19",
+        "sales": 0
       }
     ],
     "points_lastyear": [
@@ -166,43 +170,47 @@
       {
         "date": "2025-12-18",
         "sales": 725508
+      },
+      {
+        "date": "2025-12-19",
+        "sales": 615340
       }
     ]
   },
   "daily": {
-    "todayUnits": 13,
-    "yesterdayUnits": 42,
-    "todayOrders": 11,
-    "yesterdayOrders": 39,
-    "todaySales": 472886,
-    "yesterdaySales": 1444457
+    "todayUnits": 0,
+    "yesterdayUnits": 33,
+    "todayOrders": 0,
+    "yesterdayOrders": 28,
+    "todaySales": 0,
+    "yesterdaySales": 1520023
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 65,
+      "units": 68,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 50,
+      "units": 52,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 3,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 26,
+      "units": 28,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
     {
       "rank": 4,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 24,
+      "units": 25,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
