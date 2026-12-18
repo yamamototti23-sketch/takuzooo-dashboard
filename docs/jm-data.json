@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-18T11:25:39+09:00",
+  "updatedAt": "2026-12-18T12:25:07+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 102450054,
-    "orders": 3353,
-    "aov": 30555
+    "sales": 102538754,
+    "orders": 3356,
+    "aov": 30554
   },
   "month": {
-    "salesTotal": 11497913,
-    "unitsTotal": 350,
-    "ordersTotal": 305,
+    "salesTotal": 11586613,
+    "unitsTotal": 354,
+    "ordersTotal": 308,
     "days": 18
   },
   "lastYear": {
@@ -91,7 +91,7 @@
       },
       {
         "date": "2026-12-18",
-        "sales": 252406
+        "sales": 341106
       }
     ],
     "points_lastyear": [
@@ -170,18 +170,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 6,
+    "todayUnits": 10,
     "yesterdayUnits": 42,
-    "todayOrders": 5,
+    "todayOrders": 8,
     "yesterdayOrders": 39,
-    "todaySales": 252406,
+    "todaySales": 341106,
     "yesterdaySales": 1444457
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 64,
+      "units": 65,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -209,7 +209,7 @@
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 20,
+      "units": 22,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
