@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-19T06:22:55+09:00",
+  "updatedAt": "2026-12-19T07:22:41+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 103717671,
-    "orders": 3376,
-    "aov": 30722
+    "sales": 103756941,
+    "orders": 3377,
+    "aov": 30725
   },
   "month": {
-    "salesTotal": 12765530,
-    "unitsTotal": 377,
-    "ordersTotal": 328,
+    "salesTotal": 12804800,
+    "unitsTotal": 378,
+    "ordersTotal": 329,
     "days": 19
   },
   "lastYear": {
@@ -95,7 +95,7 @@
       },
       {
         "date": "2026-12-19",
-        "sales": 0
+        "sales": 39270
       }
     ],
     "points_lastyear": [
@@ -178,11 +178,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 0,
+    "todayUnits": 1,
     "yesterdayUnits": 33,
-    "todayOrders": 0,
+    "todayOrders": 1,
     "yesterdayOrders": 28,
-    "todaySales": 0,
+    "todaySales": 39270,
     "yesterdaySales": 1520023
   },
   "top5": [
@@ -203,7 +203,7 @@
     {
       "rank": 3,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 28,
+      "units": 29,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
