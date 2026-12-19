@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-19T14:24:25+09:00",
+  "updatedAt": "2026-12-20T06:22:20+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 105925474,
-    "orders": 3400,
-    "aov": 31155
+    "sales": 106814380,
+    "orders": 3423,
+    "aov": 31205
   },
   "month": {
-    "salesTotal": 14973333,
-    "unitsTotal": 415,
-    "ordersTotal": 352,
-    "days": 19
+    "salesTotal": 15862239,
+    "unitsTotal": 440,
+    "ordersTotal": 375,
+    "days": 20
   },
   "lastYear": {
-    "salesTotal": 24664283,
-    "days": 19,
+    "salesTotal": 25650103,
+    "days": 20,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -91,11 +91,15 @@
       },
       {
         "date": "2026-12-18",
-        "sales": 1520023
+        "sales": 1473823
       },
       {
         "date": "2026-12-19",
-        "sales": 2207803
+        "sales": 3039139
+      },
+      {
+        "date": "2026-12-20",
+        "sales": 103770
       }
     ],
     "points_lastyear": [
@@ -174,22 +178,26 @@
       {
         "date": "2025-12-19",
         "sales": 615340
+      },
+      {
+        "date": "2025-12-20",
+        "sales": 985820
       }
     ]
   },
   "daily": {
-    "todayUnits": 38,
-    "yesterdayUnits": 33,
-    "todayOrders": 24,
-    "yesterdayOrders": 28,
-    "todaySales": 2207803,
-    "yesterdaySales": 1520023
+    "todayUnits": 3,
+    "yesterdayUnits": 60,
+    "todayOrders": 3,
+    "yesterdayOrders": 44,
+    "todaySales": 103770,
+    "yesterdaySales": 3039139
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 68,
+      "units": 72,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -203,23 +211,23 @@
     {
       "rank": 3,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 33,
+      "units": 37,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
     {
       "rank": 4,
-      "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 25,
-      "handle": "stylish-genuine-leather-large-body-bag",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
+      "units": 30,
+      "handle": "drivers-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
     {
       "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 24,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+      "title": "『本革ボディーバッグ』（姫路レザー）",
+      "units": 26,
+      "handle": "stylish-genuine-leather-large-body-bag",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     }
   ]
 }
