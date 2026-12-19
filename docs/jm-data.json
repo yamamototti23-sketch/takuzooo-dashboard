@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-19T09:37:38+09:00",
+  "updatedAt": "2026-12-19T10:24:07+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 103785541,
-    "orders": 3378,
+    "sales": 103815241,
+    "orders": 3379,
     "aov": 30724
   },
   "month": {
-    "salesTotal": 12833400,
-    "unitsTotal": 379,
-    "ordersTotal": 330,
+    "salesTotal": 12863100,
+    "unitsTotal": 381,
+    "ordersTotal": 331,
     "days": 19
   },
   "lastYear": {
@@ -95,7 +95,7 @@
       },
       {
         "date": "2026-12-19",
-        "sales": 67870
+        "sales": 97570
       }
     ],
     "points_lastyear": [
@@ -178,11 +178,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 4,
     "yesterdayUnits": 33,
-    "todayOrders": 2,
+    "todayOrders": 3,
     "yesterdayOrders": 28,
-    "todaySales": 67870,
+    "todaySales": 97570,
     "yesterdaySales": 1520023
   },
   "top5": [
@@ -217,7 +217,7 @@
     {
       "rank": 5,
       "title": "『ブレスレット』(Silver925)",
-      "units": 22,
+      "units": 24,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
