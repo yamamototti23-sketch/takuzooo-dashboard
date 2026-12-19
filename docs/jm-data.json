@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-19T12:24:36+09:00",
+  "updatedAt": "2026-12-19T13:23:41+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 103888611,
-    "orders": 3381,
-    "aov": 30727
+    "sales": 105140352,
+    "orders": 3390,
+    "aov": 31015
   },
   "month": {
-    "salesTotal": 12936470,
-    "unitsTotal": 383,
-    "ordersTotal": 333,
+    "salesTotal": 14188211,
+    "unitsTotal": 401,
+    "ordersTotal": 342,
     "days": 19
   },
   "lastYear": {
@@ -95,7 +95,7 @@
       },
       {
         "date": "2026-12-19",
-        "sales": 170940
+        "sales": 1422681
       }
     ],
     "points_lastyear": [
@@ -178,11 +178,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 6,
+    "todayUnits": 24,
     "yesterdayUnits": 33,
-    "todayOrders": 5,
+    "todayOrders": 14,
     "yesterdayOrders": 28,
-    "todaySales": 170940,
+    "todaySales": 1422681,
     "yesterdaySales": 1520023
   },
   "top5": [
@@ -196,14 +196,14 @@
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 52,
+      "units": 53,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 3,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 30,
+      "units": 32,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
