@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-21T06:23:46+09:00",
+  "updatedAt": "2026-12-21T07:23:46+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 108058405,
-    "orders": 3450,
-    "aov": 31321
+    "sales": 108097455,
+    "orders": 3451,
+    "aov": 31324
   },
   "month": {
-    "salesTotal": 17106264,
-    "unitsTotal": 472,
-    "ordersTotal": 402,
+    "salesTotal": 17145314,
+    "unitsTotal": 473,
+    "ordersTotal": 403,
     "days": 21
   },
   "lastYear": {
@@ -103,7 +103,7 @@
       },
       {
         "date": "2026-12-21",
-        "sales": 44790
+        "sales": 83840
       }
     ],
     "points_lastyear": [
@@ -194,11 +194,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 2,
+    "todayUnits": 3,
     "yesterdayUnits": 33,
-    "todayOrders": 2,
+    "todayOrders": 3,
     "yesterdayOrders": 28,
-    "todaySales": 44790,
+    "todaySales": 83840,
     "yesterdaySales": 1370655
   },
   "top5": [
@@ -226,7 +226,7 @@
     {
       "rank": 4,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 31,
+      "units": 32,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
