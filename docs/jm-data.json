@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-20T14:23:13+09:00",
+  "updatedAt": "2026-12-21T06:23:46+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 107343638,
-    "orders": 3433,
-    "aov": 31268
+    "sales": 108058405,
+    "orders": 3450,
+    "aov": 31321
   },
   "month": {
-    "salesTotal": 16391497,
-    "unitsTotal": 453,
-    "ordersTotal": 385,
-    "days": 20
+    "salesTotal": 17106264,
+    "unitsTotal": 472,
+    "ordersTotal": 402,
+    "days": 21
   },
   "lastYear": {
-    "salesTotal": 25650103,
-    "days": 20,
+    "salesTotal": 26393180,
+    "days": 21,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -95,11 +95,15 @@
       },
       {
         "date": "2026-12-19",
-        "sales": 3010539
+        "sales": 2971489
       },
       {
         "date": "2026-12-20",
-        "sales": 661628
+        "sales": 1370655
+      },
+      {
+        "date": "2026-12-21",
+        "sales": 44790
       }
     ],
     "points_lastyear": [
@@ -182,29 +186,33 @@
       {
         "date": "2025-12-20",
         "sales": 985820
+      },
+      {
+        "date": "2025-12-21",
+        "sales": 743077
       }
     ]
   },
   "daily": {
-    "todayUnits": 16,
-    "yesterdayUnits": 60,
-    "todayOrders": 13,
-    "yesterdayOrders": 44,
-    "todaySales": 661628,
-    "yesterdaySales": 3010539
+    "todayUnits": 2,
+    "yesterdayUnits": 33,
+    "todayOrders": 2,
+    "yesterdayOrders": 28,
+    "todaySales": 44790,
+    "yesterdaySales": 1370655
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 75,
+      "units": 77,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 53,
+      "units": 54,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -218,14 +226,14 @@
     {
       "rank": 4,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 30,
+      "units": 31,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
     {
       "rank": 5,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 27,
+      "units": 28,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     }
