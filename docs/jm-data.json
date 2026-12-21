@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-21T14:26:11+09:00",
+  "updatedAt": "2026-12-22T06:22:43+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 108515550,
-    "orders": 3458,
-    "aov": 31381
+    "sales": 109246710,
+    "orders": 3470,
+    "aov": 31483
   },
   "month": {
-    "salesTotal": 17563409,
-    "unitsTotal": 482,
-    "ordersTotal": 410,
-    "days": 21
+    "salesTotal": 18294569,
+    "unitsTotal": 496,
+    "ordersTotal": 422,
+    "days": 22
   },
   "lastYear": {
-    "salesTotal": 26393180,
-    "days": 21,
+    "salesTotal": 26739152,
+    "days": 22,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -103,7 +103,11 @@
       },
       {
         "date": "2026-12-21",
-        "sales": 501935
+        "sales": 1217255
+      },
+      {
+        "date": "2026-12-22",
+        "sales": 15840
       }
     ],
     "points_lastyear": [
@@ -190,22 +194,26 @@
       {
         "date": "2025-12-21",
         "sales": 743077
+      },
+      {
+        "date": "2025-12-22",
+        "sales": 345972
       }
     ]
   },
   "daily": {
-    "todayUnits": 12,
-    "yesterdayUnits": 33,
-    "todayOrders": 10,
-    "yesterdayOrders": 28,
-    "todaySales": 501935,
-    "yesterdaySales": 1370655
+    "todayUnits": 1,
+    "yesterdayUnits": 25,
+    "todayOrders": 1,
+    "yesterdayOrders": 21,
+    "todaySales": 15840,
+    "yesterdaySales": 1217255
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 79,
+      "units": 81,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -226,16 +234,16 @@
     {
       "rank": 4,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 32,
+      "units": 33,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
     {
       "rank": 5,
-      "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 29,
-      "handle": "stylish-genuine-leather-large-body-bag",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
+      "title": "『ブレスレット』(Silver925)",
+      "units": 30,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
