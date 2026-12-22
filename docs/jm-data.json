@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-22T14:25:12+09:00",
+  "updatedAt": "2026-12-23T06:22:48+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 109298229,
-    "orders": 3477,
-    "aov": 31435
+    "sales": 109793160,
+    "orders": 3490,
+    "aov": 31459
   },
   "month": {
-    "salesTotal": 18346088,
-    "unitsTotal": 505,
-    "ordersTotal": 429,
-    "days": 22
+    "salesTotal": 18841019,
+    "unitsTotal": 519,
+    "ordersTotal": 442,
+    "days": 23
   },
   "lastYear": {
-    "salesTotal": 26739152,
-    "days": 22,
+    "salesTotal": 27139728,
+    "days": 23,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -107,7 +107,11 @@
       },
       {
         "date": "2026-12-22",
-        "sales": 231699
+        "sales": 540428
+      },
+      {
+        "date": "2026-12-23",
+        "sales": 186202
       }
     ],
     "points_lastyear": [
@@ -198,22 +202,26 @@
       {
         "date": "2025-12-22",
         "sales": 345972
+      },
+      {
+        "date": "2025-12-23",
+        "sales": 400576
       }
     ]
   },
   "daily": {
-    "todayUnits": 10,
-    "yesterdayUnits": 25,
-    "todayOrders": 8,
-    "yesterdayOrders": 21,
-    "todaySales": 231699,
-    "yesterdaySales": 1052915
+    "todayUnits": 3,
+    "yesterdayUnits": 21,
+    "todayOrders": 2,
+    "yesterdayOrders": 19,
+    "todaySales": 186202,
+    "yesterdaySales": 540428
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 84,
+      "units": 88,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
