@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-23T14:23:39+09:00",
+  "updatedAt": "2026-12-24T06:23:35+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 110133501,
-    "orders": 3497,
-    "aov": 31494
+    "sales": 110397321,
+    "orders": 3503,
+    "aov": 31515
   },
   "month": {
-    "salesTotal": 19181360,
-    "unitsTotal": 529,
-    "ordersTotal": 449,
-    "days": 23
+    "salesTotal": 19445180,
+    "unitsTotal": 537,
+    "ordersTotal": 455,
+    "days": 24
   },
   "lastYear": {
-    "salesTotal": 27139728,
-    "days": 23,
+    "salesTotal": 27694238,
+    "days": 24,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -111,7 +111,11 @@
       },
       {
         "date": "2026-12-23",
-        "sales": 526543
+        "sales": 744383
+      },
+      {
+        "date": "2026-12-24",
+        "sales": 45980
       }
     ],
     "points_lastyear": [
@@ -206,29 +210,33 @@
       {
         "date": "2025-12-23",
         "sales": 400576
+      },
+      {
+        "date": "2025-12-24",
+        "sales": 554510
       }
     ]
   },
   "daily": {
-    "todayUnits": 13,
-    "yesterdayUnits": 21,
-    "todayOrders": 9,
-    "yesterdayOrders": 19,
-    "todaySales": 526543,
-    "yesterdaySales": 540428
+    "todayUnits": 1,
+    "yesterdayUnits": 20,
+    "todayOrders": 1,
+    "yesterdayOrders": 14,
+    "todaySales": 45980,
+    "yesterdaySales": 744383
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 90,
+      "units": 91,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 54,
+      "units": 55,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
