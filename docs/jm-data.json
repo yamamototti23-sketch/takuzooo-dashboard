@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-24T08:22:56+09:00",
+  "updatedAt": "2026-12-24T09:40:05+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 110446971,
-    "orders": 3505,
-    "aov": 31511
+    "sales": 110493996,
+    "orders": 3506,
+    "aov": 31516
   },
   "month": {
-    "salesTotal": 19494830,
-    "unitsTotal": 539,
-    "ordersTotal": 457,
+    "salesTotal": 19541855,
+    "unitsTotal": 540,
+    "ordersTotal": 458,
     "days": 24
   },
   "lastYear": {
@@ -115,7 +115,7 @@
       },
       {
         "date": "2026-12-24",
-        "sales": 95630
+        "sales": 142655
       }
     ],
     "points_lastyear": [
@@ -218,11 +218,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 3,
+    "todayUnits": 4,
     "yesterdayUnits": 20,
-    "todayOrders": 3,
+    "todayOrders": 4,
     "yesterdayOrders": 14,
-    "todaySales": 95630,
+    "todaySales": 142655,
     "yesterdaySales": 744383
   },
   "top5": [
@@ -236,7 +236,7 @@
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 55,
+      "units": 56,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
