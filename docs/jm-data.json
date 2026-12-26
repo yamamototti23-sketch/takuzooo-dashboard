@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-26T13:24:49+09:00",
+  "updatedAt": "2026-12-26T14:23:29+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 111286693,
-    "orders": 3535,
-    "aov": 31481
+    "sales": 111344745,
+    "orders": 3537,
+    "aov": 31480
   },
   "month": {
-    "salesTotal": 20334552,
-    "unitsTotal": 573,
-    "ordersTotal": 487,
+    "salesTotal": 20392604,
+    "unitsTotal": 575,
+    "ordersTotal": 489,
     "days": 26
   },
   "lastYear": {
@@ -123,7 +123,7 @@
       },
       {
         "date": "2026-12-26",
-        "sales": 246604
+        "sales": 304656
       }
     ],
     "points_lastyear": [
@@ -234,18 +234,18 @@
     ]
   },
   "daily": {
-    "todayUnits": 8,
+    "todayUnits": 10,
     "yesterdayUnits": 15,
-    "todayOrders": 5,
+    "todayOrders": 7,
     "yesterdayOrders": 15,
-    "todaySales": 246604,
+    "todaySales": 304656,
     "yesterdaySales": 353763
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 99,
+      "units": 100,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
@@ -273,7 +273,7 @@
     {
       "rank": 5,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 34,
+      "units": 35,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     }
