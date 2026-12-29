@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-29T14:31:44+09:00",
+  "updatedAt": "2026-12-30T06:23:00+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 112936885,
-    "orders": 3587,
-    "aov": 31485
+    "sales": 113182145,
+    "orders": 3595,
+    "aov": 31483
   },
   "month": {
-    "salesTotal": 21984744,
-    "unitsTotal": 632,
-    "ordersTotal": 539,
-    "days": 29
+    "salesTotal": 22230004,
+    "unitsTotal": 641,
+    "ordersTotal": 547,
+    "days": 30
   },
   "lastYear": {
-    "salesTotal": 30212150,
-    "days": 29,
+    "salesTotal": 30574600,
+    "days": 30,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -135,7 +135,11 @@
       },
       {
         "date": "2026-12-29",
-        "sales": 317196
+        "sales": 512956
+      },
+      {
+        "date": "2026-12-30",
+        "sales": 49500
       }
     ],
     "points_lastyear": [
@@ -254,52 +258,56 @@
       {
         "date": "2025-12-29",
         "sales": 432960
+      },
+      {
+        "date": "2025-12-30",
+        "sales": 362450
       }
     ]
   },
   "daily": {
-    "todayUnits": 9,
-    "yesterdayUnits": 20,
-    "todayOrders": 6,
-    "yesterdayOrders": 17,
-    "todaySales": 317196,
-    "yesterdaySales": 308264
+    "todayUnits": 1,
+    "yesterdayUnits": 17,
+    "todayOrders": 1,
+    "yesterdayOrders": 13,
+    "todaySales": 49500,
+    "yesterdaySales": 512956
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 107,
+      "units": 111,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 69,
+      "units": 70,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
     {
       "rank": 3,
       "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 41,
+      "units": 42,
       "handle": "waterproof-insulated-easy-pants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
     },
     {
       "rank": 4,
+      "title": "『ブレスレット』(Silver925)",
+      "units": 36,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+    },
+    {
+      "rank": 5,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
       "units": 36,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
-    },
-    {
-      "rank": 5,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 35,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     }
   ]
 }
