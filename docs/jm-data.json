@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-30T08:22:58+09:00",
+  "updatedAt": "2026-12-30T09:40:28+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 113182145,
-    "orders": 3595,
-    "aov": 31483
+    "sales": 113220024,
+    "orders": 3596,
+    "aov": 31485
   },
   "month": {
-    "salesTotal": 22230004,
-    "unitsTotal": 641,
-    "ordersTotal": 547,
+    "salesTotal": 22267883,
+    "unitsTotal": 642,
+    "ordersTotal": 548,
     "days": 30
   },
   "lastYear": {
@@ -139,7 +139,7 @@
       },
       {
         "date": "2026-12-30",
-        "sales": 49500
+        "sales": 87379
       }
     ],
     "points_lastyear": [
@@ -266,11 +266,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 1,
+    "todayUnits": 2,
     "yesterdayUnits": 17,
-    "todayOrders": 1,
+    "todayOrders": 2,
     "yesterdayOrders": 13,
-    "todaySales": 49500,
+    "todaySales": 87379,
     "yesterdaySales": 512956
   },
   "top5": [
@@ -297,17 +297,17 @@
     },
     {
       "rank": 4,
+      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
+      "units": 37,
+      "handle": "drivers-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
+    },
+    {
+      "rank": 5,
       "title": "『ブレスレット』(Silver925)",
       "units": 36,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
-    },
-    {
-      "rank": 5,
-      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 36,
-      "handle": "drivers-knit",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     }
   ]
 }
