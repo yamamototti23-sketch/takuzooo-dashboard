@@ -1,22 +1,22 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-30T14:23:59+09:00",
+  "updatedAt": "2026-12-31T06:24:23+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 113244224,
-    "orders": 3597,
-    "aov": 31483
+    "sales": 113487624,
+    "orders": 3603,
+    "aov": 31498
   },
   "month": {
-    "salesTotal": 22292083,
-    "unitsTotal": 643,
-    "ordersTotal": 549,
-    "days": 30
+    "salesTotal": 22535483,
+    "unitsTotal": 652,
+    "ordersTotal": 555,
+    "days": 31
   },
   "lastYear": {
-    "salesTotal": 30574600,
-    "days": 30,
+    "salesTotal": 30984135,
+    "days": 31,
     "ordersTotalFullMonth": 878
   },
   "trend": {
@@ -139,7 +139,11 @@
       },
       {
         "date": "2026-12-30",
-        "sales": 111579
+        "sales": 354979
+      },
+      {
+        "date": "2026-12-31",
+        "sales": 0
       }
     ],
     "points_lastyear": [
@@ -262,29 +266,33 @@
       {
         "date": "2025-12-30",
         "sales": 362450
+      },
+      {
+        "date": "2025-12-31",
+        "sales": 409535
       }
     ]
   },
   "daily": {
-    "todayUnits": 3,
-    "yesterdayUnits": 17,
-    "todayOrders": 3,
-    "yesterdayOrders": 13,
-    "todaySales": 111579,
-    "yesterdaySales": 512956
+    "todayUnits": 0,
+    "yesterdayUnits": 12,
+    "todayOrders": 0,
+    "yesterdayOrders": 9,
+    "todaySales": 0,
+    "yesterdaySales": 354979
   },
   "top5": [
     {
       "rank": 1,
       "title": "『ネックレス』（Silver925）",
-      "units": 111,
+      "units": 113,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 2,
       "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 70,
+      "units": 71,
       "handle": "takumu-ar-jacket",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
     },
@@ -298,7 +306,7 @@
     {
       "rank": 4,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 37,
+      "units": 38,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
