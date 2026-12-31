@@ -1,321 +1,81 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2026-12-31T14:24:16+09:00",
+  "updatedAt": "2027-01-01T06:23:02+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 113533824,
-    "orders": 3604,
-    "aov": 31502
+    "sales": 113938686,
+    "orders": 3616,
+    "aov": 31510
   },
   "month": {
-    "salesTotal": 22581683,
-    "unitsTotal": 653,
-    "ordersTotal": 556,
-    "days": 31
+    "salesTotal": 125785,
+    "unitsTotal": 4,
+    "ordersTotal": 4,
+    "days": 1
   },
   "lastYear": {
-    "salesTotal": 30984135,
-    "days": 31,
-    "ordersTotalFullMonth": 878
+    "salesTotal": 677600,
+    "days": 1,
+    "ordersTotalFullMonth": 454
   },
   "trend": {
     "points": [
       {
-        "date": "2026-12-01",
-        "sales": 527890
-      },
-      {
-        "date": "2026-12-02",
-        "sales": 312973
-      },
-      {
-        "date": "2026-12-03",
-        "sales": 240111
-      },
-      {
-        "date": "2026-12-04",
-        "sales": 793745
-      },
-      {
-        "date": "2026-12-05",
-        "sales": 1120162
-      },
-      {
-        "date": "2026-12-06",
-        "sales": 745707
-      },
-      {
-        "date": "2026-12-07",
-        "sales": 163389
-      },
-      {
-        "date": "2026-12-08",
-        "sales": 280962
-      },
-      {
-        "date": "2026-12-09",
-        "sales": 197134
-      },
-      {
-        "date": "2026-12-10",
-        "sales": 452100
-      },
-      {
-        "date": "2026-12-11",
-        "sales": 852254
-      },
-      {
-        "date": "2026-12-12",
-        "sales": 678280
-      },
-      {
-        "date": "2026-12-13",
-        "sales": 421821
-      },
-      {
-        "date": "2026-12-14",
-        "sales": 200870
-      },
-      {
-        "date": "2026-12-15",
-        "sales": 800331
-      },
-      {
-        "date": "2026-12-16",
-        "sales": 2013321
-      },
-      {
-        "date": "2026-12-17",
-        "sales": 1444457
-      },
-      {
-        "date": "2026-12-18",
-        "sales": 1473823
-      },
-      {
-        "date": "2026-12-19",
-        "sales": 2971489
-      },
-      {
-        "date": "2026-12-20",
-        "sales": 1370655
-      },
-      {
-        "date": "2026-12-21",
-        "sales": 1052915
-      },
-      {
-        "date": "2026-12-22",
-        "sales": 540428
-      },
-      {
-        "date": "2026-12-23",
-        "sales": 647143
-      },
-      {
-        "date": "2026-12-24",
-        "sales": 432225
-      },
-      {
-        "date": "2026-12-25",
-        "sales": 353763
-      },
-      {
-        "date": "2026-12-26",
-        "sales": 582651
-      },
-      {
-        "date": "2026-12-27",
-        "sales": 688685
-      },
-      {
-        "date": "2026-12-28",
-        "sales": 308264
-      },
-      {
-        "date": "2026-12-29",
-        "sales": 512956
-      },
-      {
-        "date": "2026-12-30",
-        "sales": 354979
-      },
-      {
-        "date": "2026-12-31",
-        "sales": 46200
+        "date": "2027-01-01",
+        "sales": 125785
       }
     ],
     "points_lastyear": [
       {
-        "date": "2025-12-01",
-        "sales": 691647
-      },
-      {
-        "date": "2025-12-02",
-        "sales": 717753
-      },
-      {
-        "date": "2025-12-03",
-        "sales": 470805
-      },
-      {
-        "date": "2025-12-04",
-        "sales": 180620
-      },
-      {
-        "date": "2025-12-05",
-        "sales": 198586
-      },
-      {
-        "date": "2025-12-06",
-        "sales": 240900
-      },
-      {
-        "date": "2025-12-07",
-        "sales": 289740
-      },
-      {
-        "date": "2025-12-08",
-        "sales": 504025
-      },
-      {
-        "date": "2025-12-09",
-        "sales": 184250
-      },
-      {
-        "date": "2025-12-10",
-        "sales": 245850
-      },
-      {
-        "date": "2025-12-11",
-        "sales": 192830
-      },
-      {
-        "date": "2025-12-12",
-        "sales": 441320
-      },
-      {
-        "date": "2025-12-13",
-        "sales": 14473928
-      },
-      {
-        "date": "2025-12-14",
-        "sales": 1514969
-      },
-      {
-        "date": "2025-12-15",
-        "sales": 1301715
-      },
-      {
-        "date": "2025-12-16",
-        "sales": 1090942
-      },
-      {
-        "date": "2025-12-17",
-        "sales": 583555
-      },
-      {
-        "date": "2025-12-18",
-        "sales": 725508
-      },
-      {
-        "date": "2025-12-19",
-        "sales": 615340
-      },
-      {
-        "date": "2025-12-20",
-        "sales": 985820
-      },
-      {
-        "date": "2025-12-21",
-        "sales": 743077
-      },
-      {
-        "date": "2025-12-22",
-        "sales": 345972
-      },
-      {
-        "date": "2025-12-23",
-        "sales": 400576
-      },
-      {
-        "date": "2025-12-24",
-        "sales": 554510
-      },
-      {
-        "date": "2025-12-25",
-        "sales": 748225
-      },
-      {
-        "date": "2025-12-26",
-        "sales": 402827
-      },
-      {
-        "date": "2025-12-27",
-        "sales": 397100
-      },
-      {
-        "date": "2025-12-28",
-        "sales": 536800
-      },
-      {
-        "date": "2025-12-29",
-        "sales": 432960
-      },
-      {
-        "date": "2025-12-30",
-        "sales": 362450
-      },
-      {
-        "date": "2025-12-31",
-        "sales": 409535
+        "date": "2026-01-01",
+        "sales": 677600
       }
     ]
   },
   "daily": {
-    "todayUnits": 1,
-    "yesterdayUnits": 12,
-    "todayOrders": 1,
+    "todayUnits": 4,
+    "yesterdayUnits": 10,
+    "todayOrders": 4,
     "yesterdayOrders": 9,
-    "todaySales": 46200,
-    "yesterdaySales": 354979
+    "todaySales": 125785,
+    "yesterdaySales": 325277
   },
   "top5": [
     {
       "rank": 1,
-      "title": "『ネックレス』（Silver925）",
-      "units": 113,
-      "handle": "silver-necklace",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
+      "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
+      "units": 1,
+      "handle": "graypants",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
     },
     {
       "rank": 2,
-      "title": "『中綿ジャケット』(タクムARジャケット)~SMARTシリーズ",
-      "units": 71,
-      "handle": "takumu-ar-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/61_compressed_6eac1e7c-a216-4300-a845-736a26a929e3.jpg?v=1786503859"
+      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "units": 1,
+      "handle": "padded-check-shirt-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     },
     {
       "rank": 3,
-      "title": "防水イージー中綿パンツ~RELAXシリーズ",
-      "units": 43,
-      "handle": "waterproof-insulated-easy-pants",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260407__556_440a603c-a352-4075-b16e-4e359e19a8cb.jpg?v=1786586900"
-    },
-    {
-      "rank": 4,
       "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 38,
+      "units": 1,
       "handle": "drivers-knit",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "『ブレスレット』(Silver925)",
-      "units": 36,
+      "units": 1,
       "handle": "silver-bracelet",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
+    },
+    {
+      "rank": 5,
+      "title": "【廃盤】「紳士ショーツ」長めの\"丈感\"~RELAXシリーズ",
+      "units": 0,
+      "handle": "gentleman-shorts",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/96dfbf8ce0362a20de8ba7ab97350df7.jpg?v=1776451630"
     }
   ]
 }
