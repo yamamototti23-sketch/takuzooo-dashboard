@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-01T08:23:00+09:00",
+  "updatedAt": "2027-01-01T09:43:58+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 113938686,
-    "orders": 3616,
-    "aov": 31510
+    "sales": 113958636,
+    "orders": 3617,
+    "aov": 31506
   },
   "month": {
-    "salesTotal": 125785,
-    "unitsTotal": 4,
-    "ordersTotal": 4,
+    "salesTotal": 145735,
+    "unitsTotal": 5,
+    "ordersTotal": 5,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2027-01-01",
-        "sales": 125785
+        "sales": 145735
       }
     ],
     "points_lastyear": [
@@ -34,11 +34,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 4,
+    "todayUnits": 5,
     "yesterdayUnits": 10,
-    "todayOrders": 4,
+    "todayOrders": 5,
     "yesterdayOrders": 9,
-    "todaySales": 125785,
+    "todaySales": 145735,
     "yesterdaySales": 325277
   },
   "top5": [
@@ -51,10 +51,10 @@
     },
     {
       "rank": 2,
-      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "title": "『ネックレス』（Silver925）",
       "units": 1,
-      "handle": "padded-check-shirt-jacket",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
+      "handle": "silver-necklace",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
     },
     {
       "rank": 3,
@@ -72,10 +72,10 @@
     },
     {
       "rank": 5,
-      "title": "【廃盤】「紳士ショーツ」長めの\"丈感\"~RELAXシリーズ",
-      "units": 0,
-      "handle": "gentleman-shorts",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/96dfbf8ce0362a20de8ba7ab97350df7.jpg?v=1776451630"
+      "title": "「中綿バッファローチェックJKT」（全5色）~RELAXシリーズ",
+      "units": 1,
+      "handle": "padded-check-shirt-jacket",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/70_compressed_f106c3a1-9482-496b-a630-3f79ba519d78.jpg?v=1786503855"
     }
   ]
 }
