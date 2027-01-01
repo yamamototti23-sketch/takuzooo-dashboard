@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-01T12:28:34+09:00",
+  "updatedAt": "2027-01-01T13:26:12+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 114029626,
-    "orders": 3620,
-    "aov": 31500
+    "sales": 114056796,
+    "orders": 3621,
+    "aov": 31499
   },
   "month": {
-    "salesTotal": 216725,
-    "unitsTotal": 8,
-    "ordersTotal": 8,
+    "salesTotal": 243895,
+    "unitsTotal": 9,
+    "ordersTotal": 9,
     "days": 1
   },
   "lastYear": {
@@ -23,7 +23,7 @@
     "points": [
       {
         "date": "2027-01-01",
-        "sales": 216725
+        "sales": 243895
       }
     ],
     "points_lastyear": [
@@ -34,11 +34,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 8,
+    "todayUnits": 9,
     "yesterdayUnits": 10,
-    "todayOrders": 8,
+    "todayOrders": 9,
     "yesterdayOrders": 9,
-    "todaySales": 216725,
+    "todaySales": 243895,
     "yesterdaySales": 325277
   },
   "top5": [
@@ -72,10 +72,10 @@
     },
     {
       "rank": 5,
-      "title": "『レザーグローブ』(ディアスキン)",
+      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
       "units": 1,
-      "handle": "deerskin-leather-gloves",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/52_compressed_0d740649-4aba-44a9-96ed-d2be4f1fb162.jpg?v=1787441831"
+      "handle": "drivers-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     }
   ]
 }
