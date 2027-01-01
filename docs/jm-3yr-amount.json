@@ -1,6 +1,6 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-01T06:11:22+09:00",
+  "updatedAt": "2027-01-02T06:11:00+09:00",
   "metric": "sales",
   "unit": "yen",
   "note": "BASE+Shopify 合算・月次売上・直近3年ローリング (1/1 即drop)",
@@ -41,7 +41,7 @@
       "12": 23480870
     },
     "2027": {
-      "1": null,
+      "1": 600508,
       "2": null,
       "3": null,
       "4": null,
