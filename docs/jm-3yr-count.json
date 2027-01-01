@@ -1,6 +1,6 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-01T06:13:27+09:00",
+  "updatedAt": "2027-01-02T06:12:49+09:00",
   "metric": "orders",
   "unit": "count",
   "note": "BASE+Shopify 合算・月次注文件数 (件数カウント・lineItems数量ではない)・直近3年ローリング",
@@ -41,7 +41,7 @@
       "12": 562
     },
     "2027": {
-      "1": null,
+      "1": 17,
       "2": null,
       "3": null,
       "4": null,
