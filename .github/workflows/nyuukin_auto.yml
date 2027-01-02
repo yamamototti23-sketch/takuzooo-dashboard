@@ -31,6 +31,11 @@ on:
   repository_dispatch:
     types: [nyuukin_auto_run]
 
+# Main dispatch and scheduled fallback share one writer.
+concurrency:
+  group: nyuukin-auto-weekly-writer
+  cancel-in-progress: false
+
 jobs:
   run:
     runs-on: ubuntu-latest

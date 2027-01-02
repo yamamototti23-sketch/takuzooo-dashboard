@@ -2,13 +2,13 @@
 """nyuukin-auto: Shopify Payments + Komoju 入金明細 週次 自動取得
 発火: 毎週金曜 10:00 JST (GHA cron・cron-job.org)
 格納:
-  - Dropbox `⚫︎入金/2026/{月}/Shopify_YYYY-MM-DD.csv` + `KOMOJU_YYYY-MM-DD.csv`
-  - Google Drive `H683800_株式会社Japan Made屋/入金/2026/{月}/` 同上
+  - Dropbox `⚫︎入金/{入金年JST}/{月}/Shopify_YYYY-MM-DD.csv` + `KOMOJU_YYYY-MM-DD.csv`
+  - Google Drive `H683800_株式会社Japan Made屋/入金/{入金年JST}/{月}/` 同上
 
-冪等: 既存ファイル名重複時 skip
+年月は決済会社の振込日(日本時間)。ファイル名・CSV内容は従来通り。既存年月を横断照合して重複を防ぐ。
 """
-import argparse, urllib.request, urllib.parse, json, os, base64, csv, io, re, sys, tempfile
-from datetime import datetime, timezone, timedelta
+import argparse, urllib.request, urllib.parse, json, os, base64, csv, io, re, sys, tempfile, hashlib
+from datetime import datetime, date, timezone, timedelta
 from pathlib import Path
 
 # ---- 環境変数 ----
@@ -296,32 +296,196 @@ def ensure_drive_month_folder(year, month):
     year_id = drive_get_or_create_folder(year, DRIVE_NYUUKIN_FOLDER_ID)
     return drive_get_or_create_folder(month, year_id)
 
-def store_file(source_name, date_str, filename, content_bytes, dry_run=False):
-    """Dropbox+Drive 両方に格納 (冪等)"""
-    year = year_folder_from_date(date_str)
-    month = month_folder_from_date(date_str)
-    dropbox_path = f"{DROPBOX_NYUUKIN_ROOT}/{year}/{month}/{filename}"
-    print(f"  [{source_name}] {filename} ({len(content_bytes)}b)")
-    print(f"    → Dropbox: {dropbox_path}")
+JST = timezone(timedelta(hours=9))
 
+def shopify_transfer_day(payout):
+    """Provider-reported payout issue date, not the bank-credit confirmation."""
+    try:
+        issued = datetime.fromisoformat(payout["issuedAt"].replace("Z", "+00:00"))
+        if issued.tzinfo is None:
+            raise ValueError
+        return issued.astimezone(JST).date()
+    except (KeyError, ValueError, TypeError, AttributeError):
+        raise RuntimeError("Shopifyの入金日を確認できません") from None
+
+def komoju_transfer_day(content):
+    """Use the settlement CSV bank_transfer_amount row's Transfer Date.
+    Other transfer-date rows must agree. Blank dates only on known summary/fee rows.
+    """
+    try:
+        rows = list(csv.reader(io.StringIO(content.decode("utf-8-sig"), newline=""), strict=True))
+        header = rows[0]
+        if header.count("Type") != 1 or header.count("Transfer Date") != 1:
+            raise ValueError
+        ii, di = header.index("Type"), header.index("Transfer Date")
+        transfer = []
+        dates = set()
+        for row in rows[1:]:
+            if not row or not any(x.strip() for x in row):
+                continue
+            if len(row) != len(header):
+                raise ValueError
+            typ, val = row[ii].strip(), row[di].strip()
+            if not val:
+                if typ not in ("settlement_total", "bank_transfer_fee"):
+                    raise ValueError
+                continue
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", val):
+                raise ValueError
+            day = date.fromisoformat(val)
+            dates.add(day)
+            if typ == "bank_transfer_amount":
+                transfer.append(day)
+        if len(transfer) != 1 or dates != {transfer[0]}:
+            raise ValueError
+        return transfer[0]
+    except (IndexError, ValueError, UnicodeError, csv.Error, TypeError, AttributeError):
+        raise RuntimeError("KOMOJU CSVの振込日を一意確認できません") from None
+
+def placement_months(date_str, acquired_at, transfer_day):
+    """Legacy business month, actual payout month, and acquisition month.
+    Search all intervening months to prevent duplicates across prior placements.
+    """
+    if acquired_at.tzinfo is None or type(transfer_day) is not date:
+        raise RuntimeError("取得時刻または入金日不明")
+    acquired = acquired_at.astimezone(JST)
+    legacy = int(year_folder_from_date(date_str)), int(month_folder_from_date(date_str))
+    points = [legacy, (acquired.year, acquired.month), (transfer_day.year, transfer_day.month)]
+    first, last = min(points), max(points)
+    if (last[0] - first[0]) * 12 + last[1] - first[1] > 120:
+        raise RuntimeError("照合期間が過大")
+    result = []
+    y, m = first
+    while (y, m) <= last:
+        result.append(f"{y:04d}/{m:02d}")
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return result
+
+def dropbox_file_metadata(path):
+    req = urllib.request.Request(
+        "https://api.dropboxapi.com/2/files/get_metadata",
+        data=json.dumps({"path": path}).encode(),
+        headers={"Authorization": f"Bearer {dropbox_token()}", "Content-Type": "application/json"})
+    try:
+        data = json.loads(urllib.request.urlopen(req, timeout=30).read())
+    except urllib.error.HTTPError as e:
+        if e.code == 409:
+            try:
+                err = json.loads(e.read())["error"]
+                if err[".tag"] == "path" and err["path"][".tag"] == "not_found":
+                    return None
+            except (KeyError, ValueError, TypeError):
+                pass
+        raise RuntimeError("Dropboxメタデータ未確認") from None
+    if data.get(".tag") != "file" or not data.get("content_hash"):
+        raise RuntimeError("Dropboxファイル証拠不足")
+    return data
+
+def drive_exact_child(parent, name, folder=False):
+    # Inputs are fixed numeric folders or known, date-based filenames.
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
+        raise RuntimeError("Drive名前不正")
+    q = f"'{parent}' in parents and name='{name}' and trashed=false"
+    fields = "nextPageToken,incompleteSearch,files(id,name,mimeType,md5Checksum,size)"
+    token = None
+    found = []
+    seen = set()
+    while True:
+        kwargs = dict(q=q, supportsAllDrives=True, includeItemsFromAllDrives=True,
+                      corpora="drive", driveId=DRIVE_SHARED_DRIVE_ID, fields=fields, pageSize=100)
+        if token:
+            kwargs["pageToken"] = token
+        r = drive_service().files().list(**kwargs).execute()
+        if r.get("incompleteSearch") or not isinstance(r.get("files"), list):
+            raise RuntimeError("Drive照合不完全")
+        found.extend(r["files"])
+        token = r.get("nextPageToken")
+        if not token:
+            break
+        if token in seen:
+            raise RuntimeError("Driveページ重複")
+        seen.add(token)
+    if len(found) > 1:
+        raise RuntimeError("Drive同名複数、既存格納を保留")
+    if not found:
+        return None
+    item = found[0]
+    if not item.get("id") or item.get("name") != name:
+        raise RuntimeError("Drive照合不一致")
+    if (item.get("mimeType") == "application/vnd.google-apps.folder") != folder:
+        raise RuntimeError("Drive種類不一致")
+    if not folder and not item.get("md5Checksum"):
+        raise RuntimeError("Driveファイル証拠不足")
+    return item
+
+def drive_month_existing(month):
+    year, mm = month.split("/")
+    y = drive_exact_child(DRIVE_NYUUKIN_FOLDER_ID, year, folder=True)
+    if not y:
+        return None
+    m = drive_exact_child(y["id"], mm, folder=True)
+    return m["id"] if m else None
+
+def db_hash(content):
+    block = 4 * 1024 * 1024
+    return hashlib.sha256(b"".join(hashlib.sha256(content[i:i+block]).digest()
+                                  for i in range(0, len(content), block))).hexdigest()
+
+def lookup_placements(date_str, filename, acquired_at, transfer_day):
+    result = {}
+    for month in placement_months(date_str, acquired_at, transfer_day):
+        db = dropbox_file_metadata(f"{DROPBOX_NYUUKIN_ROOT}/{month}/{filename}")
+        folder = drive_month_existing(month)
+        dr = drive_exact_child(folder, filename) if folder else None
+        if db or dr:
+            result[month] = (db, dr)
+    return result
+
+def choose_placement(found, transfer_day, content):
+    if len(found) > 1:
+        raise RuntimeError("同名CSVの格納月が複数、重複防止のため保留")
+    if not found:
+        return transfer_day.strftime("%Y/%m"), None, None
+    month, (db, dr) = next(iter(found.items()))
+    if db and db.get("content_hash") != db_hash(content):
+        raise RuntimeError("Dropboxの既存CSVと取得内容が異なるため保留")
+    if dr and dr.get("md5Checksum") != hashlib.md5(content).hexdigest():
+        raise RuntimeError("Driveの既存CSVと取得内容が異なるため保留")
+    if month != transfer_day.strftime("%Y/%m") and not (db and dr):
+        raise RuntimeError("旧誤月に片側のみ存在、重複回避のため保留")
+    return month, db, dr
+
+def store_file(source_name, date_str, filename, content_bytes, *, transfer_day, dry_run=False, acquired_at=None):
+    """新規は入金月、既存両側一致は保持。旧誤月片側補完は保留。"""
+    acquired_at = acquired_at if acquired_at is not None else datetime.now(JST)
+    if acquired_at.tzinfo is None or type(transfer_day) is not date:
+        raise RuntimeError("取得時刻または入金日不明")
     if dry_run:
-        print("    (dry-run: 書き込みなし)")
-        return {"dropbox": "dry-run", "drive": "dry-run"}
-
-    # Dropbox 冪等
-    if dropbox_exists(dropbox_path):
-        print(f"    Dropbox: skip (既存)")
-        drop_r = {"skipped": True}
-    else:
-        drop_r = dropbox_upload(dropbox_path, content_bytes)
-        print(f"    Dropbox: uploaded")
-
-    # Drive (冪等 upload)
-    drive_month_id = ensure_drive_month_folder(year, month)
-    drive_r = drive_upload_bytes(filename, content_bytes, drive_month_id)
-    print(f"    Drive: {'skip (既存)' if drive_r['skipped'] else 'uploaded'}")
-
-    return {"dropbox": drop_r, "drive": drive_r}
+        month = transfer_day.strftime("%Y/%m")
+        print(f"  [{source_name}] {filename} → {month} (dry-run: 書き込みなし・既存照合未実施)")
+        return {"dropbox": "dry-run", "drive": "dry-run", "month": month}
+    month, db, dr = choose_placement(lookup_placements(date_str, filename, acquired_at, transfer_day),
+                                     transfer_day, content_bytes)
+    year, mm = month.split("/")
+    path = f"{DROPBOX_NYUUKIN_ROOT}/{month}/{filename}"
+    print(f"  [{source_name}] {filename} → {month}")
+    # Dropbox add/autorename false; unknown effects fail and reconcile next run.
+    drop_r = {"skipped": True} if db else dropbox_upload(path, content_bytes)
+    fresh_db = dropbox_file_metadata(path)
+    if not fresh_db or fresh_db.get("content_hash") != db_hash(content_bytes):
+        raise RuntimeError("Dropbox保存結果未確認")
+    drive_month_id = drive_month_existing(month)
+    if not drive_month_id:
+        drive_month_id = ensure_drive_month_folder(year, mm)
+    fresh_dr = drive_exact_child(drive_month_id, filename)
+    if fresh_dr and fresh_dr.get("md5Checksum") != hashlib.md5(content_bytes).hexdigest():
+        raise RuntimeError("Drive既存CSVと取得内容が異なるため保留")
+    drive_r = {"skipped": True} if fresh_dr else drive_upload_bytes(filename, content_bytes, drive_month_id)
+    final = lookup_placements(date_str, filename, acquired_at, transfer_day)
+    final_month, db, dr = choose_placement(final, transfer_day, content_bytes)
+    if final_month != month or not db or not dr:
+        raise RuntimeError("Dropbox/Drive一致の保存結果未確認")
+    return {"dropbox": drop_r, "drive": drive_r, "month": month}
 
 # ---- Chatwork ----
 def notify_chatwork(room_id, body):
@@ -369,12 +533,12 @@ def main():
                 type_counts = Counter(t['type'] for t in transactions)
                 print(f"    Payout {pd} type内訳: {dict(type_counts)}  total={len(transactions)}")
                 csv_bytes = build_shopify_csv(p, transactions)
-                r = store_file("Shopify", p['issuedAt'], filename, csv_bytes, dry_run=args.dry_run)
+                r = store_file("Shopify", p['issuedAt'], filename, csv_bytes, transfer_day=shopify_transfer_day(p), dry_run=args.dry_run)
                 uploaded = (not args.dry_run) and (
                     (isinstance(r.get("dropbox"), dict) and not r["dropbox"].get("skipped", False)) or
                     (isinstance(r.get("drive"), dict) and not r["drive"].get("skipped", False))
                 )
-                results["shopify"].append({"file": filename, "tx_count": len(transactions), "amount": p['net']['amount'], "uploaded": uploaded})
+                results["shopify"].append({"file": filename, "tx_count": len(transactions), "amount": p['net']['amount'], "uploaded": uploaded, "month": r["month"]})
         except Exception as e:
             print(f"❌ Shopify エラー: {e}", file=sys.stderr)
             results["errors"].append(f"Shopify: {e}")
@@ -389,12 +553,12 @@ def main():
                 pd = date_only(s['cutoff_time'])
                 filename = f"KOMOJU_{pd}.csv"
                 csv_bytes = download_komoju_csv(s)
-                r = store_file("Komoju", s['cutoff_time'], filename, csv_bytes, dry_run=args.dry_run)
+                r = store_file("Komoju", s['cutoff_time'], filename, csv_bytes, transfer_day=komoju_transfer_day(csv_bytes), dry_run=args.dry_run)
                 uploaded = (not args.dry_run) and (
                     (isinstance(r.get("dropbox"), dict) and not r["dropbox"].get("skipped", False)) or
                     (isinstance(r.get("drive"), dict) and not r["drive"].get("skipped", False))
                 )
-                results["komoju"].append({"file": filename, "size": len(csv_bytes), "amount": s['transaction_amount_cents'], "uploaded": uploaded})
+                results["komoju"].append({"file": filename, "size": len(csv_bytes), "amount": s['transaction_amount_cents'], "uploaded": uploaded, "month": r["month"]})
         except Exception as e:
             print(f"❌ Komoju エラー: {e}", file=sys.stderr)
             results["errors"].append(f"Komoju: {e}")
@@ -418,18 +582,17 @@ def main():
         uploaded_komoju = [s for s in results['komoju'] if s.get('uploaded')]
         if uploaded_shopify or uploaded_komoju:
             # 新規格納あり → 原様 DM
-            now_jst = datetime.now(timezone(timedelta(hours=9)))
-            month_str = f"{now_jst.month:02d}"
             body = "[title]入金明細CSV 週次自動格納 完了[/title]\n"
-            body += f"Google共有ドライブ「入金/{now_jst.year}/{month_str}/」に本日分を格納しました。\n\n"
+            months = sorted({s["month"] for s in uploaded_shopify + uploaded_komoju})
+            body += "Google共有ドライブ" + "・".join(f"「入金/{m}/」" for m in months) + "に格納しました。\n\n"
             if uploaded_shopify:
                 body += f"・Shopify Payments: {len(uploaded_shopify)}件\n"
                 for s in uploaded_shopify:
-                    body += f"   ・{s['file']} ({s['tx_count']}tx)\n"
+                    body += f"   ・{s['month']}/{s['file']} ({s['tx_count']}tx)\n"
             if uploaded_komoju:
                 body += f"・Komoju: {len(uploaded_komoju)}件\n"
                 for s in uploaded_komoju:
-                    body += f"   ・{s['file']}\n"
+                    body += f"   ・{s['month']}/{s['file']}\n"
             body += "\nご確認よろしくお願いいたします。"
             notify_chatwork(CHATWORK_HARA_DM, body)
         else:
