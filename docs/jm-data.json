@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-02T13:24:26+09:00",
+  "updatedAt": "2027-01-02T14:23:25+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 114645399,
-    "orders": 3637,
-    "aov": 31522
+    "sales": 114668389,
+    "orders": 3638,
+    "aov": 31520
   },
   "month": {
-    "salesTotal": 832498,
-    "unitsTotal": 26,
-    "ordersTotal": 25,
+    "salesTotal": 855488,
+    "unitsTotal": 27,
+    "ordersTotal": 26,
     "days": 2
   },
   "lastYear": {
@@ -27,7 +27,7 @@
       },
       {
         "date": "2027-01-02",
-        "sales": 291335
+        "sales": 314325
       }
     ],
     "points_lastyear": [
@@ -42,27 +42,27 @@
     ]
   },
   "daily": {
-    "todayUnits": 6,
+    "todayUnits": 7,
     "yesterdayUnits": 20,
-    "todayOrders": 6,
+    "todayOrders": 7,
     "yesterdayOrders": 19,
-    "todaySales": 291335,
+    "todaySales": 314325,
     "yesterdaySales": 541163
   },
   "top5": [
     {
       "rank": 1,
-      "title": "『ブレスレット』(Silver925)",
-      "units": 4,
-      "handle": "silver-bracelet",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
-    },
-    {
-      "rank": 2,
       "title": "『ネックレス』（Silver925）",
       "units": 4,
       "handle": "silver-necklace",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/e2006cc75c8a0ecfe3467ee75b508af8.jpg?v=1776451870"
+    },
+    {
+      "rank": 2,
+      "title": "『ブレスレット』(Silver925)",
+      "units": 4,
+      "handle": "silver-bracelet",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/1_5167d950-7d92-4c15-bd2d-b6172f488532.jpg?v=1779610394"
     },
     {
       "rank": 3,
@@ -73,17 +73,17 @@
     },
     {
       "rank": 4,
-      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
-      "units": 2,
-      "handle": "drivers-knit",
-      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
-    },
-    {
-      "rank": 5,
       "title": "黒アウターのための「\"究極\"のグレーパンツ」~SMARTシリーズ",
       "units": 2,
       "handle": "graypants",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/733edb1e425db1232bf22bd5a0bef49f.jpg?v=1776451631"
+    },
+    {
+      "rank": 5,
+      "title": "「ドライバーズニット」(3色)~RELAXシリーズ",
+      "units": 2,
+      "handle": "drivers-knit",
+      "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/20260219__30_square_compressed_4c762f62-54d3-4b3e-ad98-d6609bfde70d.jpg?v=1783561409"
     }
   ]
 }
