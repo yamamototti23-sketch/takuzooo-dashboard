@@ -1,17 +1,17 @@
 {
   "shop": "Japan Made屋",
-  "updatedAt": "2027-01-02T12:25:06+09:00",
+  "updatedAt": "2027-01-02T13:24:26+09:00",
   "refreshMinutes": 60,
   "term": {
     "sinceLabel": "6/1〜",
-    "sales": 114626809,
-    "orders": 3636,
-    "aov": 31526
+    "sales": 114645399,
+    "orders": 3637,
+    "aov": 31522
   },
   "month": {
-    "salesTotal": 813908,
-    "unitsTotal": 25,
-    "ordersTotal": 24,
+    "salesTotal": 832498,
+    "unitsTotal": 26,
+    "ordersTotal": 25,
     "days": 2
   },
   "lastYear": {
@@ -27,7 +27,7 @@
       },
       {
         "date": "2027-01-02",
-        "sales": 272745
+        "sales": 291335
       }
     ],
     "points_lastyear": [
@@ -42,11 +42,11 @@
     ]
   },
   "daily": {
-    "todayUnits": 5,
+    "todayUnits": 6,
     "yesterdayUnits": 20,
-    "todayOrders": 5,
+    "todayOrders": 6,
     "yesterdayOrders": 19,
-    "todaySales": 272745,
+    "todaySales": 291335,
     "yesterdaySales": 541163
   },
   "top5": [
@@ -67,7 +67,7 @@
     {
       "rank": 3,
       "title": "『本革ボディーバッグ』（姫路レザー）",
-      "units": 2,
+      "units": 3,
       "handle": "stylish-genuine-leather-large-body-bag",
       "thumb": "https://cdn.shopify.com/s/files/1/0712/3805/8283/files/M3A1554_1_ef495592-e3a6-4e83-8ffe-1f7f917d3092.jpg?v=1783603757"
     },
